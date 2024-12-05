@@ -8,10 +8,10 @@ The project involves developing a multimodal psychology chatbot that interacts w
 * [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-SenseAI/blob/main/senseai_projectworkplan.xlsx)
 
 # Team Members
-Sadrettin Anıl Karaçay - 202011046
-Ece Heval Ünal - 202111014 
-Zeliha Aybüke Baştürk(SENG) - 202028034 
-Özge Alkan(SENG) - 202128406 
-Mustafa Tozman(SENG) - 202128014
+* Sadrettin Anıl Karaçay - 202011046
+* Ece Heval Ünal - 202111014 
+* Zeliha Aybüke Baştürk(SENG) - 202028034 
+* Özge Alkan(SENG) - 202128406 
+* Mustafa Tozman(SENG) - 202128014
 
 # Advisors
