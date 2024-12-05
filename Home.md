@@ -3,6 +3,8 @@ SenseAI The project involves developing a multimodal psychology chatbot that int
 
 # Documents
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-SenseAI/blob/main/Files/SenseAI%20literature%20review.pdf)
+* [SRS](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-SenseAI/blob/main/Files/SRS_SenseAI.docx)
+* [Market Research](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-SenseAI/blob/main/Files/SenseAI_MarketResearch.docx)
 
 # Team Members
 
