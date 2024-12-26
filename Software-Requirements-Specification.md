@@ -590,3 +590,51 @@ The system shall provide new users with a secure and user-friendly way to create
 **REQ-016: Optional Profile Fields**
 * Optional fields for user profile information (e.g., phone number, date of birth) should be clearly marked and not mandatory for account creation.
 
+#### ● 3.2.1.4 Sending text for analysis
+
+##### ● 3.2.1.4.1 Introduction/Purpose of feature
+
+The system shall allow users to input text for emotion and sentiment analysis, enabling SenseAI to interpret emotional cues within user responses. By processing the input, SenseAI’s analysis module will detect underlying emotions (e.g., happiness, sadness, anger) and overall sentiment (positive, negative, neutral).
+
+##### ● 3.2.1.4.2 Stimulus/Response sequence
+
+1. System: Show textbox for input
+2. User: Enter input. 
+3. User: Taps "Send" button.
+4. System: Validates text input and sends it to the model for analysis with other input types (if exists).
+5. System: Displays loading indicator.
+6. Model: Processes the input.
+7. System: Receives analysis results, saves it to the database and the device.
+8. System: Displays results to the user.
+
+##### ● 3.2.1.4.3 Associated functional requirements
+
+**REQ-017: Chat Interface Appearance**
+* Chatting with the AI should look and feel like users are chatting with a friend on an app. Both input and output text should be displayed as text bubbles, and the screen should be vertically scrollable.
+
+**REQ-018: Keyboard Interaction**
+* The device's keyboard should not obstruct previous text while the user is typing new inputs.
+
+#### ● 3.2.1.5 Using voice as input
+
+##### ● 3.2.1.5.1 Introduction/Purpose of feature
+
+The system shall allow users to input audio by processing the audio through text-to-speech conversion. It shall also take audio input and analyze it to return a response to the user.
+
+##### ● 3.2.1.5.2 Stimulus/Response sequence
+
+1. System: Show microphone icon for input
+2. User: Taps the icon
+3. User:Speaks to the microphone.
+4. System: Detects speech and uses TTS (text to speech) and converts it to text input.
+5. System: Validates input and sends it to the model for analysis with other input types (if exists).
+6. System: Displays loading indicator.
+7. Model: Processes the input.
+8. System: Receives analysis results, saves it to the database and the device.
+9. System: Displays results to the user.
+
+
+##### ● 3.2.1.5.3 Associated functional requirements
+
+**REQ-019: Display User Input in Textbox**
+* The transcript of the user’s input should be added to the input textbox, ready to be sent.
