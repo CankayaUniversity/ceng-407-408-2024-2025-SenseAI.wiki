@@ -485,3 +485,36 @@ _**Non-Functional Requirements (NFR)**_
 * NFR-05: The system shall log errors and system performance metrics for analysis and troubleshooting.
 * NFR-06: The system shall maintain a 99.9% uptime reliability rate.
 * NFR-07: The application shall comply with applicable data protection regulations (e.g., GDPR, HIPAA).
+
+
+### 3.2.1 SenseAI users
+
+#### ● 3.2.1.1 Logging in
+
+##### ● 3.2.1.1.1 Introduction/Purpose of feature
+
+The Logging In feature allows authorized users to securely access the SenseAI application and their personalized data. This feature serves as an entry point to ensure data privacy, personalized experience, and user accountability. The system should let users stay logged in once login is successfully completed.
+
+##### ● 3.2.1.1.2 Stimulus/Response sequence
+
+1. System: Check if user logged in before
+2. System: Direct to landing page if user logged in
+3. System: Else, show login screen with text fields for e-mail and password
+4. User: Fills in account info 
+5. User: Tap login
+6. System: Check account credentials and direct user to landing page if correct
+7. System: Else show error
+
+##### ● 3.2.1.1.3 Associated functional requirements
+
+**REQ-001: User Authentication via Google**
+* Users should be able to log in using their Google accounts.
+
+**REQ-002: User Sign-Up with Email and Password**
+* Users should be able to sign up by inputting their email and a password.
+
+**REQ-003: User Logout Functionality**
+* Users should be able to log out of their account at any time.
+
+**REQ-004: Persistent Login State**
+* Logged-in users should remain logged in unless they explicitly log out. Closing the app should not log them out. The login screen should be bypassed for users who are already logged in.
