@@ -535,4 +535,20 @@ The system shall allow users to securely update their passwords to maintain acco
 6. System: If validation passes, update the password and confirm the change to the user.
 7. System: If validation fails, display an error message and prompt the user to try again.
 
+##### ● 3.2.1.2.3 Associated functional requirements
+
+**REQ-005: Verify Current Password Before Update**
+* The system must verify the user’s current password before allowing the password to be updated.
+
+**REQ-006: New Password Security Standards**
+* The new password must meet defined security standards, including a minimum length, inclusion of special characters, and exclusion of easily guessable patterns.
+
+**REQ-007: Confirmation on Password Change**
+* The system should send a confirmation email or notification upon successful password change.
+
+**REQ-008: Block Repeated Passwords**
+* The feature must block the repeated use of the last X passwords for additional security.
+
+**REQ-009: Account Lock After Multiple Failed Attempts**
+* If the password change attempt fails multiple times, the system must temporarily lock the account to prevent unauthorized access.
 
