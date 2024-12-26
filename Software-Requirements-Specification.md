@@ -409,3 +409,15 @@ On this page, users send queries to the system and receive answers. Users can se
 #### ● 3.1.1.9 Forgot Password
 
 If the user clicks on the "forgot password" button, the system directs them to a page where they will write the e-mail that will reset the password. If they enter a valid e-mail, the user should be directed to the page where they will determine the new password. They should click on the "Submit Password" button to save the new password. (Figure 8)
+
+### 3.1.2 Hardware interfaces
+
+#### ● 3.1.2.1 Input Devices
+
+Touchscreen: SenseAI should support touch input on the mobile device’s touchscreen for user interactions such as tapping and swiping.
+Microphone: The devices that users use should support microphone input for inputs sent via voice.
+Camera: Camera should be supported for inputs received from users’ facial expressions.
+Sensor: Smartwatch input should be supported for inputs received from users’ watches.
+
+
+
