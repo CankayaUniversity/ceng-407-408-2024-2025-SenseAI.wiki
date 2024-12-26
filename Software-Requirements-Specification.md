@@ -552,3 +552,41 @@ The system shall allow users to securely update their passwords to maintain acco
 **REQ-009: Account Lock After Multiple Failed Attempts**
 * If the password change attempt fails multiple times, the system must temporarily lock the account to prevent unauthorized access.
 
+#### ● 3.2.1.3 Sign up
+
+##### ● 3.2.1.3.1 Introduction/Purpose of feature
+
+The system shall provide new users with a secure and user-friendly way to create an account. This feature ensures the onboarding process is seamless while verifying the user's identity and maintaining system integrity.
+
+##### ● 3.2.1.3.2 Stimulus/Response sequence
+
+1. System: Display a "Sign Up" form with fields for required information (e.g., email, password, name).
+2. User: Fills out the required information and submits the form.
+3. System: Validate the input data for accuracy and completeness (e.g., valid email format, strong password).
+4. System: Check if the email is already associated with an existing account.
+5. System: If validation passes, create a new user account and send a confirmation email or message to the provided address.
+6. System: If validation fails, display an error message and prompt the user to correct the input.
+
+##### ● 3.2.1.3.3 Associated functional requirements
+
+**REQ-010: Ensure Unique Email Addresses**
+* The system must ensure that email addresses are unique and not already in use.
+
+**REQ-011: Password Security Criteria**
+* Passwords must meet security criteria, including minimum length, inclusion of special characters, and resistance to dictionary attacks.
+
+**REQ-012: Email Verification**
+* The system should require users to verify their email address by sending a confirmation link or code.
+
+**REQ-013: Encryption of Sensitive User Data**
+* The system must encrypt sensitive user data, such as passwords, during storage and transmission.
+
+**REQ-014: User Input Error Messages**
+* The system should provide error messages that guide users in correcting any issues with their input (e.g., “Email already in use” or “Password is too weak”).
+
+**REQ-015: Compliance with Data Privacy Regulations**
+* The feature must comply with data privacy regulations by securely handling user-provided information.
+
+**REQ-016: Optional Profile Fields**
+* Optional fields for user profile information (e.g., phone number, date of birth) should be clearly marked and not mandatory for account creation.
+
