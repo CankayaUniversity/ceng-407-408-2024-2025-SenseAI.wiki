@@ -419,5 +419,25 @@ If the user clicks on the "forgot password" button, the system directs them to a
 * Camera: Camera should be supported for inputs received from users’ facial expressions.
 * Sensor: Smartwatch input should be supported for inputs received from users’ watches.
 
+#### ● 3.1.2.2 Output Devices
+
+* Display: SenseAI should be able to render the user interface on the mobile device's screen, utilizing the available screen resolution and aspect ratio.
+
+#### ● 3.1.2.3 Network Connectivity
+
+SenseAI will require access to the device's internet connection to communicate with external services.
+
+### 3.1.3 Software interfaces
+
+Software Interfaces will have the features mentioned in the 2.1.4 Software Interfaces section.
+
+### 3.1.4 Communications interfaces
+
+Communication Interface will have the features mentioned in the 2.1.5 Communication Interfaces section.
 
 
+
+3.2   Functional Requirements
+--------------------------------------
+
+In this section, the functional requirements for the SenseAI project will be defined by the system features and the main services provided by the product. Below is the requirement list and use case diagram showing the users and their operations at a high level.
