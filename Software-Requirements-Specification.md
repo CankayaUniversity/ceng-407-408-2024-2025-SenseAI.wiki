@@ -766,4 +766,76 @@ The Logging In feature allows admins to securely access the SenseAI application 
 **REQ-007: Forgot Password Option**
 * A "Forgot Password" option should be available to help admins recover access in case of credential loss.
 
+#### ● 3.2.2.2 Forgot password
+
+##### ● 3.2.2.2.1 Introduction/Purpose of feature
+ 
+The system shall allow users to securely update their passwords to maintain account security and protect their personal information. This feature ensures that users can regularly update their credentials or recover access in case of a potential breach.
+
+##### ● 3.2.2.2.2 Stimulus/Response sequence
+
+1. System: Display a "Change Password" option in the account settings.
+2. User: Taps on the "Change Password" option.
+3. System: Prompt the user to input their current password and the new password twice for confirmation.
+4. User: Enters the current password and the new password.
+5. System: Validates the current password and checks if the new password meets the required security criteria (e.g., length, character mix).
+6. System: If validation passes, update the password and confirm the change to the user.
+7. System: If validation fails, display an error message and prompt the user to try again.
+
+##### ● 3.2.2.2.3 Associated functional requirements
+
+**REQ-008: Password Change Verification**
+* The system must verify the user’s current password before allowing the password to be updated.
+
+**REQ-009: Password Security Standards**
+* The new password must meet defined security standards, including minimum length, inclusion of special characters, and exclusion of easily guessable patterns.
+
+**REQ-010: Confirmation Notification**
+* The system should send a confirmation email or notification upon successful password change.
+
+**REQ-011: Password Reuse Prevention**
+* The feature must block repeated use of the last X passwords for additional security.
+
+**REQ-012: Account Lock on Multiple Failed Attempts**
+* If the password change attempt fails multiple times, the system must temporarily lock the account to prevent unauthorized access.
+
+#### ● 3.2.2.3 Sign up
+
+##### ● 3.2.2.3.1 Introduction/Purpose of feature
+ 
+The system shall provide new users with a secure and user-friendly way to create an account. This feature ensures the onboarding process is seamless while verifying the user's identity and maintaining system integrity.
+
+##### ● 3.2.2.3.2 Stimulus/Response sequence
+
+1. System: Display a "Sign Up" form with fields for required information (e.g., email, password, name).
+2. User: Fills out the required information and submits the form.
+3. System: Validate the input data for accuracy and completeness (e.g., valid email format, strong password).
+4. System: Check if the email is already associated with an existing account.
+5. System: If validation passes, create a new user account and send a confirmation email or message to the provided address.
+6. System: If validation fails, display an error message and prompt the user to correct the input.
+
+##### ● 3.2.2.3.3 Associated functional requirements
+
+**REQ-013: Unique Email Validation**
+* The system must ensure that email addresses are unique and not already in use.
+
+**REQ-014: Secure Password Criteria**
+* Passwords must meet security criteria, including minimum length, inclusion of special characters, and resistance to dictionary attacks.
+
+**REQ-015: Email Verification**
+* The system should require users to verify their email address by sending a confirmation link or code.
+
+**REQ-016: Encryption of Sensitive Data**
+* The system must encrypt sensitive user data, such as passwords, during storage and transmission.
+
+**REQ-017: User Input Error Messages**
+* The system should provide error messages that guide users in correcting any issues with their input (e.g., “Email already in use” or “Password is too weak”).
+
+**REQ-018: Data Privacy Compliance**
+* The feature must comply with data privacy regulations by securely handling user-provided information.
+
+**REQ-019: Optional User Profile Fields**
+* Optional fields for user profile information (e.g., phone number, date of birth) should be clearly marked and not mandatory for account creation.
+
+
 
