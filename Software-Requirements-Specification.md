@@ -414,10 +414,10 @@ If the user clicks on the "forgot password" button, the system directs them to a
 
 #### ● 3.1.2.1 Input Devices
 
-Touchscreen: SenseAI should support touch input on the mobile device’s touchscreen for user interactions such as tapping and swiping.
-Microphone: The devices that users use should support microphone input for inputs sent via voice.
-Camera: Camera should be supported for inputs received from users’ facial expressions.
-Sensor: Smartwatch input should be supported for inputs received from users’ watches.
+* Touchscreen: SenseAI should support touch input on the mobile device’s touchscreen for user interactions such as tapping and swiping.
+* Microphone: The devices that users use should support microphone input for inputs sent via voice.
+* Camera: Camera should be supported for inputs received from users’ facial expressions.
+* Sensor: Smartwatch input should be supported for inputs received from users’ watches.
 
 
 
