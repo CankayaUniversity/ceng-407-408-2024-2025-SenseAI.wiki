@@ -518,3 +518,21 @@ The Logging In feature allows authorized users to securely access the SenseAI ap
 
 **REQ-004: Persistent Login State**
 * Logged-in users should remain logged in unless they explicitly log out. Closing the app should not log them out. The login screen should be bypassed for users who are already logged in.
+
+#### ● 3.2.1.2 Forgot password
+
+##### ● 3.2.1.2.1 Introduction/Purpose of feature
+
+The system shall allow users to securely update their passwords to maintain account security and protect their personal information. This feature ensures that users can regularly update their credentials or recover access in case of a potential breach.
+
+##### ● 3.2.1.2.2 Stimulus/Response sequence
+
+1. System: Display a "Change Password" option in the account settings.
+2. User: Taps on the "Change Password" option.
+3. System: Prompt the user to input their current password and the new password twice for confirmation.
+4. User: Enters the current password and the new password.
+5. System: Validates the current password and checks if the new password meets the required security criteria (e.g., length, character mix).
+6. System: If validation passes, update the password and confirm the change to the user.
+7. System: If validation fails, display an error message and prompt the user to try again.
+
+
