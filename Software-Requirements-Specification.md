@@ -658,7 +658,6 @@ The system shall allow users to input photos using their smart devices for analy
 9. System: Displays results to the user.
 
 
-
 ##### ● 3.2.1.6.3 Associated functional requirements
 
 **REQ-020: In-App Photo Capture**
@@ -727,5 +726,44 @@ The system shall provide users with access to a history feature, allowing them t
 
 **REQ-027: Search and Filter History**
 * The system should provide a search or filter option, allowing users to find specific past interactions based on keywords or date ranges.
+
+### 3.2.2 Admin
+
+#### ● 3.2.2.1 Logging in
+
+The Logging In feature allows admins to securely access the SenseAI application and their personalized data. This feature serves as an entry point to ensure data privacy, personalized experience, and user accountability. The system should let users stay logged in once login is successfully completed.
+
+##### ● 3.2.2.1.1 Stimulus/Response sequence
+
+1. System: Check if user logged in before
+2. System: Direct to landing page if user logged in
+3. System: Else, show login screen with text fields for email and password
+4. User: Fills in account info 
+5. User: Tap login
+6. System: Check account credentials and direct user to landing page if the user is admin
+7. System: Else show error
+
+##### ● 3.2.2.1.2 Associated functional requirements
+
+**REQ-001: Secure Admin Authentication**
+* The system must securely authenticate the admin's credentials using industry-standard encryption methods.
+
+**REQ-002: Session Token Management**
+* The system should store a secure session token to keep the admin logged in until the session expires or the admin logs out manually.
+
+**REQ-003: Skip Login for Active Sessions**
+* If the user has previously logged in and their session is active, the system should skip the login screen and redirect them directly to the landing page.
+
+**REQ-004: Error Messages for Invalid Login**
+* Invalid login attempts should trigger appropriate error messages (e.g., "Invalid email or password") without exposing sensitive information.
+
+**REQ-005: Retry Limit and Lockout**
+* The system must enforce a retry limit to prevent brute-force login attempts and temporarily lock the account after exceeding the limit.
+
+**REQ-006: Admin Role Validation**
+* The login feature must validate that the user has an admin role before granting access to the admin dashboard or personalized data.
+
+**REQ-007: Forgot Password Option**
+* A "Forgot Password" option should be available to help admins recover access in case of credential loss.
 
 
