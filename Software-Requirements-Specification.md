@@ -441,3 +441,47 @@ Communication Interface will have the features mentioned in the 2.1.5 Communicat
 --------------------------------------
 
 In this section, the functional requirements for the SenseAI project will be defined by the system features and the main services provided by the product. Below is the requirement list and use case diagram showing the users and their operations at a high level.
+
+
+**Users**
+_User Functional Requirements (User-FR)_
+
+* User-FR-01: The system shall allow users to register and log in to the application.
+* User-FR-02: Users shall be able to update and delete the information entered during registration.
+* User-FR-03: The system shall enable users to send data via text, images, audio, and biometric data.
+* User-FR-04: Users shall be able to choose the type of query (text, image, audio, or biometric data) from the homepage.
+* User-FR-05: Users shall be able to start new AI chats and access or delete old chats from their history page.
+* User-FR-06: Users shall be able to search past queries by title and change the query name from history.
+* User-FR-07: Users shall be able to choose between dark mode and light mode.
+* User-FR-08: Users shall be able to subscribe to premium features or make in-app purchases for advanced functionalities.
+* User-FR-09: Users shall be guided by the system to ensure images are taken in sufficient lighting and at appropriate angles for accurate analysis.
+* User-FR-10: The system shall warn users when videos/photos exceed the size limit or when texts exceed the character limit.
+
+**Administrators**
+_Admin Functional Requirements (Admin-FR)_
+
+* Admin-FR-01: Administrators shall be able to monitor the system's compliance with ethical standards.
+* Admin-FR-02: Administrators shall manage premium feature access and subscription statuses for users.
+* Admin-FR-03: Administrators shall be able to track data quality issues and provide resolution guidelines to users.
+* Admin-FR-04: Administrators shall oversee system updates to support additional languages and ensure accurate localization.
+
+**System**
+_System Functional Requirements (System-FR)_
+
+* System-FR-01: The system shall analyze the user’s emotional state and provide feedback.
+* System-FR-02: The system shall comply with ethical standards when providing mental health advice, ensuring sensitivity to users' needs.
+* System-FR-03: Wearable devices or existing health applications shall be integrated for biometric data.
+* System-FR-04: The system shall provide a user-friendly interface that is easy to learn, remember, and visually appealing.
+* System-FR-05: The system shall clearly convey problems to users when errors occur and allow recovery.
+* System-FR-06: The system shall support user authentication via an external authentication API to secure access to personal data and interactions.
+* System-FR-07: The system shall initially support the English language, with future multilingual expansion potential.
+
+_**Non-Functional Requirements (NFR)**_
+
+* NFR-01: The system shall ensure high performance, with minimal response time for user queries.
+* NFR-02: The system shall adhere to security standards to protect user data and privacy.
+* NFR-03: The interface shall maintain visual consistency and responsiveness across multiple devices.
+* NFR-04: The system shall be scalable to handle increased user traffic and data volume in the future.
+* NFR-05: The system shall log errors and system performance metrics for analysis and troubleshooting.
+* NFR-06: The system shall maintain a 99.9% uptime reliability rate.
+* NFR-07: The application shall comply with applicable data protection regulations (e.g., GDPR, HIPAA).
