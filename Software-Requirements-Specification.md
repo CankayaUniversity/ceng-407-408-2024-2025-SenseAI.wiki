@@ -989,8 +989,8 @@ The mobile application that offers psychological support will be developed in a 
 4  References
 =======================
 
-[1] Software Engineering Department, "Graduation Projects," SENG, [Online]. Available: https://seng.cankaya.edu.tr/graduation-projects/. [Accessed 28 June 2024].
-[2] American Psychiatric Association, Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5). Arlington, VA: American Psychiatric Publishing, 2013.
-[3] American Psychological Association, Guidelines for the Practice of Telepsychology. [Online]. Available:[ https://www.apa.org/practice/guidelines/telepsychology](https://www.apa.org/practice/guidelines/telepsychology), 2013.
-[4]  Google. (2024). Material Design Guidelines. Retrieved from https://material.io/design
-[5] NIST Special Publication 800-57 - Recommendation for Key Management: Part 1 (Current Practices).
+1. Software Engineering Department, "Graduation Projects," SENG, [Online]. Available: https://seng.cankaya.edu.tr/graduation-projects/. [Accessed 28 June 2024].
+2. American Psychiatric Association, Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5). Arlington, VA: American Psychiatric Publishing, 2013.
+3. American Psychological Association, Guidelines for the Practice of Telepsychology. [Online]. Available:[ https://www.apa.org/practice/guidelines/telepsychology](https://www.apa.org/practice/guidelines/telepsychology), 2013.
+4. Google. (2024). Material Design Guidelines. Retrieved from https://material.io/design
+5. NIST Special Publication 800-57 - Recommendation for Key Management: Part 1 (Current Practices).
