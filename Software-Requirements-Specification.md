@@ -951,3 +951,46 @@ The server's processor power, RAM and storage capacity should not negatively aff
 #### 3.5.1.1 Material Design Guidelines
 
 Sense AI’s user interface will be designed in accordance with Google’s Material Design Principles[4] to provide a consistent, modern, and user-friendly experience. Material Design provides a comprehensive guide to visual design, motion, and interaction principles that enhance usability and add aesthetic appeal. This design approach makes it easy for users to interact naturally with the chatbot, while providing a professional and reliable interface standard.
+
+3.6   Software system attributes
+--------------------------------------
+
+### 3.6.1 Reliability
+
+A chatbot system that provides psychological support is critical in terms of reliability. The system must provide a sustainable service without losing users' past conversations and analyses. Therefore, regular data backup mechanisms will be implemented. In addition, continuous tests will be conducted to minimize system errors and provide uninterrupted service.
+
+### 3.6.2 Availability
+
+The system should be available 24/7 and include recovery and restart mechanisms for disaster recovery situations. High availability (HA) infrastructure will be used to minimize user waiting time.
+
+### 3.6.3 Security
+
+Users’ personal data and chat content must be protected against both accidental and malicious access. Security measures will include:
+
+* Use of reliable cryptographic algorithms (e.g. AES-256) [5]to encrypt data,
+* Two-factor authentication for user logins,
+* Role-based access control to ensure only authorized individuals can access sensitive data,
+* Regular verification processes to ensure data integrity.
+
+### 3.6.4 Maintainability
+
+The chatbot will be developed in a modular structure. Each function will be in a separate module and these modules can be updated or changed independently when necessary. Thanks to the object-oriented design, it will be easy to expand the chatbot by adding new features or improving existing features. The system should allow automatic updates to be installed remotely via the Google Play Store and Apple App Store without requiring user intervention. Updates should not disrupt the user experience and should ensure the integrity and security of the data. The system will apply Over-the-Air (OTA) updates to keep the system up to date via the Google Play Store and Apple App Store.
+
+### 3.6.5 Portability
+
+The mobile application that offers psychological support will be developed in a way that it can work seamlessly on different mobile devices and operating systems (iOS, Android). In this direction:
+
+* Platform-dependent codes will be minimized,
+* Tools that provide cross-platform compatibility will be used in the development process,
+* It will be optimized to meet the requirements of mobile application stores,
+* Its compatibility with various screen sizes and resolutions will be tested.
+* This approach will ensure that the application offers a seamless user experience on different devices.
+
+4  References
+=======================
+
+[1] Software Engineering Department, "Graduation Projects," SENG, [Online]. Available: https://seng.cankaya.edu.tr/graduation-projects/. [Accessed 28 June 2024].
+[2] American Psychiatric Association, Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5). Arlington, VA: American Psychiatric Publishing, 2013.
+[3] American Psychological Association, Guidelines for the Practice of Telepsychology. [Online]. Available:[ https://www.apa.org/practice/guidelines/telepsychology](https://www.apa.org/practice/guidelines/telepsychology), 2013.
+[4]  Google. (2024). Material Design Guidelines. Retrieved from https://material.io/design
+[5] NIST Special Publication 800-57 - Recommendation for Key Management: Part 1 (Current Practices).
