@@ -837,5 +837,117 @@ The system shall provide new users with a secure and user-friendly way to create
 **REQ-019: Optional User Profile Fields**
 * Optional fields for user profile information (e.g., phone number, date of birth) should be clearly marked and not mandatory for account creation.
 
+#### ● 3.2.2.4 Review user record
+
+##### ● 3.2.2.4.1 Introduction/Purpose of feature
+ 
+This feature enables admins to access and manage detailed records of individual users, including their activities, queries, and biometric or manual inputs. It supports efficient monitoring and accountability while ensuring user data privacy and system transparency.
+
+##### ● 3.2.2.4.2 Stimulus/Response sequence
+
+1. System: Display a list of user records in the admin panel, with options to search and filter users.
+2. Admin: Search for or filter the user list to locate a specific user ID,username and select the user record.
+3. System: Retrieve and display the selected user's record with the following sections:
+> Personal Information:
+> > 1. Username, email address, user ID, account status (active/inactive).
+> System Interaction Logs:
+> > User’s login/logout actions, connection status.
+> > The last active date and time on the application.
+> Query History:
+> > A chronological list of all queries submitted by the user:
+> > *  Query content.
+> > *  Submission date and time.
+> > *  Results or error messages returned for the query.
+> > *  Query status (completed, failed, pending).
+> Biometric Data:
+> > Latest biometric data (e.g., BPM) if the user is connected to Google Fit.
+> > Connection status: "Connected" or "Not Connected."
+> Linked Services:
+> > Status of connections with external services like Google Fit.
+4. System: Display a confirmation dialog for each selected action.
+5. Admin: Confirm or cancel the action.
+6. System: Execute the action, display a record.
+
+##### ● 3.2.2.4.3 Associated functional requirements
+
+**REQ-020: User Record Management**
+* The system must provide an interface for searching, filtering, and viewing user records.
+
+**REQ-021: Query History Display**
+* The user's query history must be displayed in detail, including query content, results, timestamps, and statuses.
+
+**REQ-022: Biometric Data Access**
+* Biometric data should only be displayed if the user is connected to an external service like Google Fit.
+
+**REQ-023: Admin Action Logging**
+* All admin actions must be logged with action type, timestamp, and admin identity for auditing purposes.
+
+**REQ-024: Authorized Admin Access**
+* User details can only be edited or deleted by authorized admins.
+
+**REQ-025: Query History Search and Filter**
+* The query history must support search and filter functionality for efficient review.
+
+**REQ-026: Separate Activity Logs**
+* The system must maintain separate logs for user and admin activities.
 
 
+#### ● 3.2.2.5 User access control
+
+##### ● 3.2.2.5.1 Introduction/Purpose of feature
+ 
+This feature allows admins to manage and regulate user access within the system. It enables the assignment of roles, permission settings, and account status management, ensuring that users can only access the resources and actions appropriate to their role. This is critical for maintaining security, privacy, and operational efficiency within the application.
+
+##### ● 3.2.2.5.2 Stimulus/Response sequence
+
+1. System: Search users with options to search, filter, and sort by roles, permissions, or activity status (active/inactive).
+2. Admin: Select a specific user from the list to review or modify their access permissions.
+3. System: Retrieve and display the selected user’s access details.
+4. Admin: Closes an account, changes access permissions, or changes the role of another account.
+5. System: Display a confirmation dialog summarizing the changes.
+6. Admin: Confirm or cancel the action.
+7. System: Execute the changes, update the user’s record in the database, and display a success or error message. 
+
+
+##### ● 3.2.2.5.3 Associated functional requirements
+
+**REQ-027: Unified Dashboard for User Access Management**
+* The system must provide a unified dashboard for searching, filtering, and managing user access.
+
+**REQ-028: Role and Permission Impact Preview**
+* Changes to roles, permissions, or account statuses must show their impact clearly before confirmation.
+
+**REQ-029: Admin Action Audit Log**
+* The system must maintain an audit log of all actions performed, including timestamps, changes, and admin details.
+
+**REQ-030: Safeguards for Account Status Changes**
+* Account status changes should have safeguards (e.g., warnings) to prevent unintentional lockouts.
+
+**REQ-031: Independent Management of Permissions and Roles**
+* Permissions and roles should be manageable independently to ensure granular control over access.
+
+
+3.3   Performance requirements
+--------------------------------------
+
+* The application shall be available 24/7 to ensure accessibility at any time.
+* 95% of system responses to user requests shall be completed within 1 minute to ensure timely feedback.
+* The system shall initially support up to 5 simultaneous users, with scalability to support more users as the application matures and a more advanced hardware is provided.
+* The system shall handle multimodal data types, including text, images, audio, and biometric data.
+* Users who engage with audio and video functionalities shall use compatible devices to ensure smooth data transmission and processing.
+
+3.4   Logical database requirements
+--------------------------------------
+
+The system must ensure 24/7 availability of the database without any interruption or service interruption. The database will be backed up daily to ensure uninterrupted accessibility of the database in the event of hardware or software failure, to ensure data integrity and to support disaster recovery procedures. Users' past queries will be stored in the database indefinitely until the user deletes them.
+
+3.5   Design constraints
+--------------------------------------
+
+The server's processor power, RAM and storage capacity should not negatively affect the performance of the Chatbot as the number of users increases. The device should support microphone, camera, smart watch, touchscreen features.
+
+### 3.5.1 Standards compliance
+
+#### 3.5.1.1 Material Design Guidelines
+
+Sense AI’s user interface will be designed in accordance with Google’s Material Design Principles[4] to provide a consistent, modern, and user-friendly experience. Material Design provides a comprehensive guide to visual design, motion, and interaction principles that enhance usability and add aesthetic appeal. This design approach makes it easy for users to interact naturally with the chatbot, while providing a professional and reliable interface standard.
