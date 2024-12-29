@@ -410,12 +410,28 @@ On this page, users send queries to the system and receive answers. Users can se
 
 If the user clicks on the "forgot password" button, the system directs them to a page where they will write the e-mail that will reset the password. If they enter a valid e-mail, the user should be directed to the page where they will determine the new password. They should click on the "Submit Password" button to save the new password. (Figure 8)
 
+* Login_01 ![Login_01](https://github.com/user-attachments/assets/fcce1b60-161a-438a-b288-295b898404b8) 
+* Login_02 ![Login_02](https://github.com/user-attachments/assets/96ae09e4-983a-40e7-81e3-3bfb47deef6c)
+* Login_03 ![Login_03](https://github.com/user-attachments/assets/738858d2-e590-44d7-bc1b-1097813a9539)
+* Login_04 ![Login_04](https://github.com/user-attachments/assets/3a167ae2-b4d6-4ae9-9862-f6db3954124c)
+* Main_01 ![Main_01](https://github.com/user-attachments/assets/17c859b0-04c2-4594-9207-acca1d992874)
+* Main_02 ![Main_02](https://github.com/user-attachments/assets/ce4207c5-7bf0-4cf9-a48e-eb40ee70235b)
+* Profile_01 ![Profile_01](https://github.com/user-attachments/assets/7a696463-b627-4327-9a45-408e51359d3e)
+* Chat_01 ![Chat_01](https://github.com/user-attachments/assets/4e9ed242-e7c9-4c4f-9fb1-fcfb3b3f3ff2)
+* Chat_02 ![Chat_02](https://github.com/user-attachments/assets/dd5c3265-7c0a-4400-a32c-f63cfa29a742)
+* Admin_01 ![Admin_01](https://github.com/user-attachments/assets/05f35d32-7611-4290-b735-cb11b8ede3cd)
+* Admin_02 ![Admin_02](https://github.com/user-attachments/assets/265b0472-4cc5-4709-b50b-1c67f2d84d15)
+* Admin_03 ![Admin_03](https://github.com/user-attachments/assets/5de77566-06b0-438c-a774-3aca22cb9078)
+* Admin_04_05_06 ![Admin_04_05_06](https://github.com/user-attachments/assets/3749e644-862c-4977-8450-591d866dd17e)
+ 
+
 ### 3.1.2 Hardware interfaces
 
 #### ● 3.1.2.1 Input Devices
 
 * Touchscreen: SenseAI should support touch input on the mobile device’s touchscreen for user interactions such as tapping and swiping.
-* Microphone: The devices that users use should support microphone input for inputs sent via voice.
+* Microphone:
+ The devices that users use should support microphone input for inputs sent via voice.
 * Camera: Camera should be supported for inputs received from users’ facial expressions.
 * Sensor: Smartwatch input should be supported for inputs received from users’ watches.
 
