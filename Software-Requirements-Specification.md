@@ -502,6 +502,8 @@ _**Non-Functional Requirements (NFR)**_
 * NFR-06: The system shall maintain a 99.9% uptime reliability rate.
 * NFR-07: The application shall comply with applicable data protection regulations (e.g., GDPR, HIPAA).
 
+Func_Req ![Func_Req](https://github.com/user-attachments/assets/f52138d9-208a-46dc-a98f-89f4a00a07fa)
+
 
 ### 3.2.1 SenseAI users
 
@@ -534,6 +536,10 @@ The Logging In feature allows authorized users to securely access the SenseAI ap
 
 **REQ-004: Persistent Login State**
 * Logged-in users should remain logged in unless they explicitly log out. Closing the app should not log them out. The login screen should be bypassed for users who are already logged in.
+
+Activity_Diagram 
+![Act_Diagram](https://github.com/user-attachments/assets/caa3c177-8091-4502-9272-a8b1a1e99b0a)
+
 
 #### ● 3.2.1.2 Forgot password
 
@@ -742,6 +748,9 @@ The system shall provide users with access to a history feature, allowing them t
 
 **REQ-027: Search and Filter History**
 * The system should provide a search or filter option, allowing users to find specific past interactions based on keywords or date ranges.
+
+Activity_Diagram_For_Sending_Input ![Act_Diagram_Sending_Inp](https://github.com/user-attachments/assets/47bc8271-6310-4486-927f-35b8c079ba7f)
+
 
 ### 3.2.2 Admin
 
