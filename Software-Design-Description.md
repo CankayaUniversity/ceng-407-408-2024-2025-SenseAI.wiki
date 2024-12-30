@@ -108,6 +108,7 @@ This document details the design and development process of a software or system
 - **RAM:** Minimum 16 GB.  
 - **Storage:** At least 1 TB SSD.  
 - **Network:** High-speed internet connection.
+
 ## 3. User Interface
 
 ### 3.1 Login Page
@@ -203,12 +204,20 @@ This document details the design and development process of a software or system
 
 | **Title**                 | Hey, [username]                                                       |
 |---------------------------|-------------------------------------------------------------------------|
-| **Sub-Title (Last Conversation)** | Date and time of the last conversation.                      |
-| **Sub-Title (Mood)**      | Displays the user's mood type and corresponding icon.                 |
-| **Sub-Title (We talked about...)** | Shows the latest chat topic.                                 |
-| **Start Conversation Title** | Option to start a new conversation.                               |
-| **Sub-Title (How are you feeling today?)** | Mood selection icons for the user.                 |
-| **Navigation Buttons**    | Buttons to navigate between Home, Chat, Profile, and Settings tabs. |
+| **Sub-Title** | Last Conversation.                      |
+| **Date and Time** | Shows the last conversation date and time.|
+| **Sub-Title**  | Mood        |
+| **Mood Field** | Shows mood type.                                 |
+| **Mood Icon** | Shows mood.                               |
+| **Sub-Title** | We talked about.(Shows the latest chat topic)                 |
+| **Chat Name Field**    | Shows the latest chat title. |
+| **Start Conversation Title**    | Tab for start new chat. |
+| **Sub-Title**    | How are you feeling today? |
+| **Mood Icons** | User select for the day mood.                        |
+| **Home Button** | Tab with a home icon for navigating to the main page.           |
+| **Chat Button** | Tab with a chat bubble icon for accessing chat page.           |
+| **User Profile Button** | Tab with a user icon for see account details.           |
+| **Settings Button** | Tab for managing account.           |
 
 ### 3.7 Admin Pages
 
@@ -234,7 +243,7 @@ This document details the design and development process of a software or system
 | **Title**                 | Hey, [username]                                                       |
 |---------------------------|-------------------------------------------------------------------------|
 | **Sub-Title**             | User Record                                                          |
-| **Record Field**          | Shows the record information of users.                               |
+| **Record Field**          | Shows the record information of users to admin.                               |
 | **Query Contents**        | Redirected query content page.                                       |
 | **Log in/Log out actions** | Redirected log in/out actions page.                                  |
 | **Settings Button**       | Tab for managing account.                                            |
@@ -258,47 +267,287 @@ This document details the design and development process of a software or system
 
 | **Title**                 | Log Information                                                      |
 |---------------------------|-------------------------------------------------------------------------|
-| **Log Details**           | Displays details of the logs including timestamps and user actions.   |
-| **Search Logs**           | Search functionality for specific log entries.                       |
-| **Export Logs**           | Option to export logs for external review or backup.                 |
+| **Logged in/out Fields**     | Shows the log in/out information of user to admin.   |
+| **Date and Time**           | Shows users log in/out informaiton to admin.          |
+| **Settings Button**           | Tab for managing account.                 |
 
 #### 3.7.5 User Access Control Page
 
 ![image](https://github.com/user-attachments/assets/0e673053-5569-40af-8e30-3be74a9b819e)
 
-*(Figure 12: User Access Control Page)*
+*(Figure 12: User List Page)*
 
-| **Title**                 | User Access Control                                                  |
+| **Title**                 | User List                                                  |
 |---------------------------|-------------------------------------------------------------------------|
-| **User List**             | Displays the list of all users with their access rights.             |
-| **Edit Permissions**      | Option to edit user access permissions.                              |
-| **Add/Remove Users**      | Buttons to add or remove users from the system.                      |
-| **Save Changes**          | Button to save changes made to user access settings.                 |
+| **User Fields**             | Shows users as a list.             |
+| **Search Button**      | Admin searches users with ID or username.                  |
+| **Select User Button**      | Tab the one of user then tab to this button for select the user.                      |
+| **Settings Button**           | Tab for managing account.                 |
+
+![image](https://github.com/user-attachments/assets/6dd5b881-be0d-4abb-8184-9bd0291f2d02)
+
+*(Figure 13: Access Control Page)*
+
+| **Title**                 | User Access Control                                                 |
+|---------------------------|-------------------------------------------------------------------------|
+| **User ID Field**             | Shows users ID information.             |
+| **User Info Field**      | Shows the information of user.                  |
+| **Sub-Title**      | Change Role.                  |
+| **Make Admin Button**      | Tab to button for changing user role.                  |
+| **Sub-Title**      | Block the user.                  |
+| **Block Button**      | Tab to block the user.                  |
+| **Sub-Title**      | Manage Access                 |
+| **Manage Button**      | Tab to manage accessing of user.                  |
+| **Settings Button**           | Tab for managing account.                 |
 
 #### 3.7.6 Configuration Page
 
-| **Title**                 | Configuration Settings                                               |
-|---------------------------|-------------------------------------------------------------------------|
-| **System Preferences**    | Options to configure system-level preferences.                       |
-| **Update Settings**       | Button to apply updates to configuration changes.                    |
-| **Reset to Default**      | Option to reset all settings to their default values.                |
+![image](https://github.com/user-attachments/assets/3ffcfc20-7dbd-4b28-b79f-38d1f93195c1)
 
-*(Figure 13: Configuration Page)*
+*(Figure 14: Admin Configuration Page)*
+
+| **Title**                 | Configuration                                              |
+|---------------------------|-------------------------------------------------------------------------|
+| **Search Bar**    | Allows searching configurations.                       |
+| **Add Button**       | Allows adding new configurations.                    |
+| **Configuration Box**      | Opens configuration detail popup.                |
+| **Edit Button**           | Allows editing the configuration.                 |
+| **Settings Button**           | Tab for managing account.                 |
 
 ### 3.8 Forgot Password Pages
 
-| **Title**                 | Forgot Password                                                      |
-|---------------------------|-------------------------------------------------------------------------|
-| **E-mail Input Field**    | Field to input the registered e-mail address.                        |
-| **Submit Button**         | Button to send a password reset link to the entered e-mail address.  |
-| **Back Button**           | Redirects to the login page.                                          |
+![image](https://github.com/user-attachments/assets/a3e24c01-89ea-4a71-a7a3-5486f84faa0e)
 
-*(Figure 14: Forgot Password Page)*
+*(Figure 15: Entering E-Mail Address Page)*
+
+| **Title**                 | SenseAI                                                     |
+|---------------------------|-------------------------------------------------------------------------|
+| **Expanation Part**           | Explanation for directing user.                                          |
+| **E-mail Field**    | Field where the user will enter hir/her e-mail address.Accepts data only in e-mail format.                        |
+| **Submit Button**         | Submit for e-mail address.  |
+| **Back to Sign In Link Button**           | Redirects user to the Log In Page.     |
+| **Google Sign-Up Button**           | Secondary button with Google icon for signing up wia Google authentication.                                          |
+
+![image](https://github.com/user-attachments/assets/7737d027-3cf8-452d-896a-7b7c5e54e241)
+
+*(Figure 16: New Password Page)*
+
+| **Title**                 | SenseAI                                                     |
+|---------------------------|-------------------------------------------------------------------------|
+| **New Password Field**           | Field where the user will enter new password.  |
+| **Verify Password Field**    | Field where the user will verify new password.       |
+| **Reset Password Button**         | Button for resetting password.  |
+| **Explanation Part**           | Explain the new passworn constraints.     |
 
 ### 3.9 Settings Page
 
+![image](https://github.com/user-attachments/assets/77ec0d67-ef0a-41f4-a629-005c045b89c0)
+
+*(Figure 17: Settings Page)*
+
 | **Title**                 | Settings                                                            |
 |---------------------------|-------------------------------------------------------------------------|
-| **Profile Settings**      | Options to update user profile information.                         |
-| **Notification Settings** | Options to configure notification preferences.                      |
-| **Language Settings**     | Option to change
+| **My Account Button**      | With this button users can see their account.                         |
+| **Preferences Button** | With this button users can manage their preferences.                      |
+| **Notifications Button**     | With this button users can manage their notification preferences. |
+| **Request My Data Button**     | Used to obtain user information. |
+| **Share Button**     | Copies the link to share the app. |
+| **Feedback Button**     | With this button users can rate the system. |
+| **Privacy Policy Button**     | Contains information regarding the use of personal data. |
+| **Terms-Conditions Button**     | Shows the terms of use of the service. |
+| **Log Out Button**     | With this button users can log out the system. |
+
+
+## 4. High Level Design
+
+![image](https://github.com/user-attachments/assets/8fe7334c-6756-409e-b8eb-ec5a653d7f19)
+
+*(Figure 19: Module Diagram)*
+
+
+![image](https://github.com/user-attachments/assets/8b34135e-721a-470e-84d8-81059cb717ca)
+
+*(Figure 20: Class Diagram)*
+
+4.1 Server  Module
+------------------
+
+The  Server  module  provides  the  core  backend  infrastructure  that  runs  the  entire  system.  It handles  HTTP  requests  and  manages  data  communication  between  the  client  and  server.
+
+Additionally,  it  provides  real-time  messaging  services  using  technologies  like  socket.io.  The server  coordinates  the  overall  operation  of  the  application  and  works  in  integration  with  other modules  to  fulfill  user  requests.  Data  from  users  is  processed  through  the  server  and appropriate  responses  are  sent  back  to  the  user.
+
+4.2 AIModal  Module:
+--------------------
+
+The  AIModal  module  is  the  artificial  intelligence  model  that  generates  responses  to  user messages.  This  model  works  with  a  specific  AI  algorithm  to  analyze  each  incoming  query  and generate  the  most  accurate  response.  AIModal  can  be  customized  based  on  the  AI  model  used in  the  project  and  can  continuously  evolve  based  on  user  interactions.  This  module  plays  a
+
+critical  role  in  ensuring  that  the  conversation  occurs  in  a  meaningful  and  natural  way.
+
+4.3 Chat  Management  Module
+----------------------------
+
+The  Chat  Management  module  is  responsible  for  managing  the  chats  that  users  have.  This module  ensures  that  chat  histories  are  stored,  messages  are  organized,  and  sorted.  Each message  is  stored  with  details  like  which  user  it  belongs  to  and  which  chat  session  it  is
+
+associated  with.  This  module  is  critical  for  providing  users  with  access  to  previous  chats, ensuring  a  more  comprehensive  and  consistent  conversation  history.
+
+4.4 Profile  Management  Module
+-------------------------------
+
+The  Profile  Management  module  manages  the  editing  and  updating  of  user  profiles.  User information  is  stored  and  can  be  edited  here.  This  module  allows  users  to  manage  all information  related  to  their  accounts.
+
+4.5 Authentication  Module
+--------------------------
+
+The  Authentication  module  handles  the  authentication  process  of  users.  This  module ensures  a  secure  authentication  process  when  users  log  in  or  create  a  new  account.  Typically, token-based  authentication  is  used  to  manage  each  user's  access  level.  The  Authentication module  is  crucial  for  maintaining  the  security  of  the  system.
+
+4.6 Client  App Module
+----------------------
+
+The  Client  App  module  is  the  interface  where  the  user  interacts  with  the  chatbot.  This module  typically  works  as  a  web  or  mobile  application,  enabling  users  to  chat  using  text,  voice, images,  and  other  media  types.  The  Client  App  captures  the  messages  typed  by  users,  sends them  to  the  server,  and  displays  the  responses  from  the  server.  The  user  interface  (UI)  and  user
+
+experience  (UX)  are  optimized  to  provide  a  friendly  and  engaging  conversation  experience.  In this  module,  users  receive  responses  generated  by  the  AIModel  and  continue  their  interactions with the chatbot.
+
+4.7 Chat  Manager  Module
+-------------------------
+
+The  Chat  Manager  module  is  responsible  for  handling  the  type  of  queries  sent  during  a  chat session.  It  allows  users  to  select  the  type  of  query  (such  as  text,  photo,  video,  etc.)  they  want  to send.  This  module  ensures  that  the  correct  processing  is  applied  based  on  the  selected  query type,  enabling  flexible  interaction  with  the  chatbot.
+
+## 5. Low Level Design
+5.1 Authentication  Module
+--------------------------
+
+This  diagram  explains  the  user's  registration  and  login  to  the  system.
+
+![image](https://github.com/user-attachments/assets/54ef1504-8ef0-4f5c-9507-997453a7aaf4)
+
+*(Figure 21: Authentication Activity Diagram)*
+
+5.2 Chat  Manager  Module
+-------------------------
+
+It  is  a  module  where  the  type  of  query  that  the  user  will  send  is  determined.  The  modules and  steps  selected  by  the  user  are  shown  in  the  diagrams  below.
+
+![image](https://github.com/user-attachments/assets/e7f09e03-b58a-435d-bd9e-9b2e0c2f15c8)
+
+*(Figure 22: Chat Activity Diagram)*
+
+5.3 Profile  Management  Module
+-------------------------------
+
+The  steps  that  users  take  to  change  their  account  properties  are  shown  in  the  diagram below.
+
+![image](https://github.com/user-attachments/assets/14e250b1-2749-452d-ab66-5bb0a7aea6e4)
+
+*(Figure 23: Setting Activity Diagram)*
+
+## 6. Database Design
+6.1 E-R Diagram
+
+![image](https://github.com/user-attachments/assets/2220f6c9-1bb8-4eca-a7d7-df9228aa11e3)
+
+*(Figure 24: ERD (Entity-Relationship Diagram)*
+
+6.2 Tables
+----------
+
+6.2.2 User
+----------
+
+### Attributes:
+
+1. **UserID**:  Primary  Key,  Integer,  Unique  identifier  for  each  user.
+
+2. **Username**:  String,  The  name  chosen  by  the  user.
+
+3. **Password**:  String,  Encrypted  password  for  the  user.
+
+4. **Role**:  String,  The  role  of  the  user  (e.g.,  Admin,  User).
+
+5. **LoginInfo**:  String,  Information  about  the  user's  login  records.
+
+6. **Email**:  String,  User's  email  address.
+
+6.2.2 Report
+------------
+
+### Attributes:
+
+1. **ReportID**:  Primary  Key,  Integer,  Unique  identifier  for  each  report.
+
+2. **Summary**:  String,  A  summary  of  the  report.
+
+3. **AnalysisResult**:  String,  The  analysis  result  included  in  the  report.
+
+4. **GenerationDate**:  Date,  The  date  the  report  was  generated.
+
+5. **UserID**:  Foreign  Key,  Integer,  References  the  User  table.
+
+6.2.3 MoodEntry
+---------------
+
+### Attributes:
+
+1. **EntryID**:  Partial  Key,  Integer,  Unique  identifier  for  each  mood  entry.
+
+2. **Date**:  Date,  The  date  the  mood  entry  was  recorded.
+
+3. **MoodType**:  String,  The  type  of  mood  (e.g.,  Happy,  Sad).
+
+4. **UserID**:  Foreign  Key,  Integer,  References  the  User  table.
+
+6.2.4 Session
+-------------
+
+### Attributes:
+
+1. **ChatID**:  Primary  Key,  Integer,  Unique  identifier  for  each  session.
+
+2. **Title**:  String,  The  title  of  the  session.
+
+3. **DateCreated**:  Date,  The  date  the  session  was  created.
+
+4. **Transcript**:  Text,  The  transcript  of  the  session.
+
+5. **UserID**:  Foreign  Key,  Integer,  References  the  User  table.
+
+6.2.5 ChatMessage
+-----------------
+
+### Attributes:
+
+1. **MessageID**:  Partial  Key,  Integer,  Unique  identifier  for  each  chat  message.
+
+2. **Content**:  Text,  The  content  of  the message.
+
+3. **Timestamp**:  DateTime,  The  time  the  message  was  sent.
+
+4. **SenderType**:  String,  Type  of  sender  (e.g.,  User,  System).
+
+5. **ChatID**:  Foreign  Key,  Integer,  References  the  Session  table.
+
+6.2.6 Device
+------------
+
+### Attributes:
+
+1. **DeviceID**:  Primary  Key,  Integer,  Unique  identifier  for  each  device.
+
+2. **DeviceType**:  String,  The  type  of  device  (e.g.,  Wearable,  Smartphone).
+
+3. **Features**:  String,  Features  of  the  device.
+
+4. **UserID**:  Foreign  Key,  Integer,  References  the  User  table.
+
+6.2.7 Data
+----------
+
+### Attributes:
+
+1. **DataID**:  Partial  Key,  Integer,  Unique  identifier  for  each  data  entry.
+
+2. **DataType**:  String,  The  type  of  data  (e.g.,  Sensor  Data,  Analysis  Data).
+
+3. **Timestamp**:  DateTime,  The  time  the  data  was  generated.
+
+4. **DeviceID**:  Foreign  Key,  Integer,  References  the  Device  table.
+
