@@ -45,11 +45,7 @@ The intended audience includes developers, testers, project managers, and stakeh
 | RAM       | Random Access Memory                |
 | SSD       | Solid State Disk                    |
 
-### 1.4 References
-
-- Software Design Description (SDD) IEEE 1016-2009, 2017. [Online]. Available: [SDD IEEE 1016-2009](https://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf). [Accessed: Dec. 27, 2024].
-
-### 1.5 Overview
+### 1.4 Overview
 
 This document details the design and development process of a software or system. Below are summaries of the topics covered in each section:
 
@@ -65,7 +61,7 @@ This document details the design and development process of a software or system
 
 - **References (Section 7):** The final section lists all the sources and references cited throughout the document. It includes technical documents, libraries, and other relevant materials used.
 
-### 1.6 Version History
+### 1.5 Version History
 
 | Version No | Description of Change          | Date          |
 |------------|-------------------------------|---------------|
@@ -85,29 +81,29 @@ This document details the design and development process of a software or system
 **Minimum Requirements:**
 
 - **OS:** Android 10.0 or iOS 13.0 and above.  
-- **RAM:** Minimum 2 GB (recommended 4 GB or more).  
-- **Storage:** At least 150 MB available space.  
-- **Network:** Active internet connection (Wi-Fi or 4G/5G recommended).  
+- **RAM:** RAM: 4 GB minimum (6 GB or more recommended for better performance).  
+- **Storage:** 200 MB of available space (additional space may be required for user data and media). 
+- **Network:** Active internet connection (Wi-Fi or 4G/5G recommended for reliable performance)
 
 ### 2.2 Application Server
 
 **Minimum Requirements:**
 
-- **OS:** Ubuntu 20.04 LTS or Windows Server 2019.  
-- **CPU:** Quad-core processor.  
-- **RAM:** Minimum 8 GB.  
-- **Storage:** At least 500 GB available space.  
-- **Network:** High-speed internet connection with static IP.  
+- **OS:** Ubuntu 20.04 LTS or Windows 10/11 (Desktop versions)  
+- **CPU:** Dual-core processor (Intel i3/Ryzen 3 or higher)  
+- **RAM:** 8 GB minimum (16 GB recommended for smooth operation)  
+- **Storage:** 50 GB available space (SSD for better performance)  
+- **Network:** 50 GB available space (SSD for better performance)  
 
 ### 2.3 Database Server
 
 **Minimum Requirements:**
 
-- **OS:** Ubuntu 20.04 LTS or Windows Server 2019.  
-- **CPU:** Quad-core processor.  
-- **RAM:** Minimum 16 GB.  
-- **Storage:** At least 1 TB SSD.  
-- **Network:** High-speed internet connection.
+- **OS:** Ubuntu 20.04 LTS or Windows 10/11  
+- **CPU:** Dual-core processor (Intel i3/Ryzen 3 or higher)  
+- **RAM:** 8 GB minimum (16 GB recommended)
+- **Storage:** 256 GB SSD (for fast read/write operations)
+- **Network:** Standard internet connection (at least 20-50 Mbps).
 
 ## 3. User Interface
 
@@ -360,7 +356,7 @@ This document details the design and development process of a software or system
 
 ## 4. High Level Design
 
-![image](https://github.com/user-attachments/assets/8fe7334c-6756-409e-b8eb-ec5a653d7f19)
+![image](https://github.com/user-attachments/assets/61c2fe18-62c5-4f4d-b8f9-94f359ad774a)
 
 *(Figure 19: Module Diagram)*
 
@@ -551,3 +547,6 @@ The  steps  that  users  take  to  change  their  account  properties  are  show
 
 4. **DeviceID**:  Foreign  Key,  Integer,  References  the  Device  table.
 
+# 7. References
+
+- Software Design Description (SDD) IEEE 1016-2009, 2017. [Online]. Available: [SDD IEEE 1016-2009](https://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SDD-ieee-1016-2009.pdf). [Accessed: Dec. 27, 2024].
