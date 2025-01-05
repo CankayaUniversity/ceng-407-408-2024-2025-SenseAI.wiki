@@ -11,6 +11,8 @@ The project involves developing a multimodal psychology chatbot that interacts w
 # Documents
 * [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-SenseAI/wiki/Project-Work-Plan)
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-SenseAI/wiki/Literature-Review)
+* [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-SenseAI/wiki/Software-Requirements-Specification)
+* [Software Design Description](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-SenseAI/wiki/Software-Design-Description)
 
 # [Project Webpage](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-SenseAI/wiki/Project-Web-Page)
 
