@@ -1,0 +1,1 @@
+[You can access the report from this link](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-SenseAI/blob/main/SenseAI%20Project%20Report.pdf)
