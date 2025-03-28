@@ -131,35 +131,50 @@ AI Specialist | Ensure AI predictions are consistent with real data and improve 
 </body>
 </html>
 
-
 6. Entry and Exit Criteria
-Entry Criteria:
-Feature implementation is complete and deployed to test environment
+Entry Criteria
 
-Required endpoints are stable and documented
+Feature implementation is complete and deployed to the test environment
 
-Test data (users, faces, chat samples) are available in test DB
+Required API endpoints are functional and documented
 
-Exit Criteria:
-All major test cases executed with PASS status
+Test database includes test users, images, and sample biometric data
 
-No open critical/blocker issues
+Exit Criteria
 
-Regression tests passed after fixes
+All high and medium priority test cases pass
 
-Stakeholder review and approval of test report
+No critical or blocker-level bugs remain unresolved
+
+Regression testing is completed for fixed bugs
+
+Final test summary is approved by project stakeholders
 
 7. Test Case ID Format
-Each test case will be labeled using this standard format:
+Each test case ID follows this structure:
+
+php-template
+Kopyala
+Düzenle
 <Module>.<Component>.<Type>.<Index>
+Legend
 
-Examples:
+Module: The main section (e.g., MO = Mobile, API = Backend)
 
-MO.LG.fn.01 — Mobile > Login > Functional Test 01
+Component: Feature area (e.g., LG = Login, AI = Emotion Detection)
 
-MO.AI.fn.07 — Mobile > AI > Functional Test 07
+Type: Test type (fn = Functional, ui = UI, sec = Security, etc.)
 
-MO.SEC.fn.03 — Mobile > Security > Functional Test 03
+Index: Sequential number
+
+Examples
+
+MO.LG.fn.01 → Mobile > Login > Functional Test 01
+
+MO.AI.fn.07 → Mobile > AI > Functional Test 07
+
+MO.SEC.fn.03 → Mobile > Security > Functional Test 03
+
 <hr>
 <p><em>Document Version: 1.1</em><br>
 <em>Prepared by: SenseAI QA Team</em><br>
