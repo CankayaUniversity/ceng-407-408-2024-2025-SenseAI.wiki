@@ -1,0 +1,97 @@
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><p><strong>SenseAI Test Plan Document</strong></p>
+<hr>
+<p><strong>1. Introduction</strong></p>
+<p><strong>1.1 Project Overview</strong>
+SenseAI is a mobile psychology chatbot application designed to offer AI-powered emotional wellness support through multimodal data analysis. The system leverages cutting-edge technologies such as Natural Language Processing (NLP), computer vision (CV), and biometric signals from wearable devices (e.g., smartwatches) to analyze users' emotional states and deliver personalized mental health assistance.</p>
+<p><strong>1.2 Purpose of the Test Plan</strong>
+The purpose of this document is to define the strategy, objectives, scope, resources, and overall approach to testing for the SenseAI application. It serves as a quality assurance roadmap for validating that all components of the application are functioning as intended, ensuring reliability, security, and performance prior to production release.</p>
+<p><strong>1.3 Test Objectives</strong></p>
+<ul>
+<li>
+<p>Validate core input mechanisms including: text-based chat, voice messages, face image uploads, and biometric signals.</p>
+</li>
+<li>
+<p>Verify AI functionality for emotion detection via facial recognition and sentiment analysis.</p>
+</li>
+<li>
+<p>Ensure multimodal data fusion delivers accurate and reliable emotional assessments.</p>
+</li>
+<li>
+<p>Confirm secure and functional user registration, authentication, and session handling.</p>
+</li>
+<li>
+<p>Validate admin functionalities including user management and log auditing.</p>
+</li>
+<li>
+<p>Ensure high usability and visual consistency across light/dark mode and various screen sizes.</p>
+</li>
+<li>
+<p>Identify and mitigate performance bottlenecks under concurrent usage.</p>
+</li>
+<li>
+<p>Assess application resilience under unexpected user behaviors and invalid inputs.</p>
+</li>
+</ul>
+<hr>
+<p><strong>2. Test Scope</strong></p>
+<p><strong>2.1 In-Scope Features</strong></p>
+<ul>
+<li>
+<p>Email/password and Google OAuth registration and login flows</p>
+</li>
+<li>
+<p>Chatbot engine (AI-driven natural language replies)</p>
+</li>
+<li>
+<p>Biometric input via Google Fit (heart rate, activity levels)</p>
+</li>
+<li>
+<p>Face analysis module using camera or uploaded image</p>
+</li>
+<li>
+<p>Chat history management and sentiment tracking</p>
+</li>
+<li>
+<p>Admin Panel: user blocking, activity logs, analytics dashboard</p>
+</li>
+<li>
+<p>Theme switching (light/dark)</p>
+</li>
+<li>
+<p>API request/response validation</p>
+</li>
+</ul>
+<p><strong>2.2 Out-of-Scope Features</strong></p>
+<ul>
+<li>
+<p>Direct human therapist integration</p>
+</li>
+<li>
+<p>Real-time emotion prediction on live video streams</p>
+</li>
+<li>
+<p>Hardware failures or third-party device SDK bugs</p>
+</li>
+</ul>
+<hr>
+<p><strong>3. Test Types</strong></p>
+
+Type | Description
+-- | --
+Functional Testing | Check if each module behaves as specified (e.g., login, chatbot response, admin features)
+UI Testing | Ensure consistent look-and-feel and responsive layout in both themes
+AI Validation | Evaluate AI accuracy for emotion recognition from multimodal data
+API Testing | Validate RESTful APIs: input, output schema, latency, and error handling
+Performance Testing | Assess app performance during high usage (e.g., 100+ concurrent users)
+Security Testing | Test session expiry, input sanitization, password protection, and role-based access
+Edge Case Testing | Simulate scenarios like empty input, blurry image, multiple faces, long messages, etc.
+
+
+<hr>
+<p><em>Document Version: 1.1</em><br>
+<em>Prepared by: SenseAI QA Team</em><br>
+<em>Last Updated: March 28, 2025</em></p></body></html><!--EndFragment-->
+</body>
+</html>
