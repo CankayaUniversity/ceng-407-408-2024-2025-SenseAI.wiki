@@ -115,8 +115,9 @@ Edge Case Testing | Simulate scenarios like empty input, blurry image, multiple 
 <p data-start="487" data-end="562" class=""><strong data-start="487" data-end="496">Tools</strong>: Postman, JMeter, Android Studio Emulator, GitHub Actions (CI/CD)</p>
 </li>
 </ul>
-<hr data-start="564" data-end="567" class="">
-<h3 data-start="569" data-end="606" class=""><strong data-start="573" data-end="606">5. Roles and Responsibilities</strong></h3>
+<html>
+<body>
+<!--StartFragment--><h3 data-start="140" data-end="177" class=""><strong data-start="144" data-end="177">5. Roles and Responsibilities</strong></h3>
 <div class="overflow-x-auto contain-inline-size">
 Role | Responsibilities
 -- | --
@@ -129,7 +130,6 @@ AI Specialist | Ensure AI predictions are consistent with real data and improve 
 </div><!--EndFragment-->
 </body>
 </html>
-
 
 <hr>
 <p><em>Document Version: 1.1</em><br>
