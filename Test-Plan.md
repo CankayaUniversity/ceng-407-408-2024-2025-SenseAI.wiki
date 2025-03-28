@@ -200,14 +200,8 @@ Each test case ID follows this structure:
 
 ---
 
-**Document Version**: 1.1  
+**Document Version**: 1.0  
 **Prepared by**: *SenseAI QA Team*  
 **Last Updated**: March 28, 2025
 
 
-<hr>
-<p><em>Document Version: 1.1</em><br>
-<em>Prepared by: SenseAI QA Team</em><br>
-<em>Last Updated: March 28, 2025</em></p></body></html><!--EndFragment-->
-</body>
-</html>
