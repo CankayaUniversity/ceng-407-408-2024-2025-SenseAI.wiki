@@ -116,6 +116,10 @@ Edge Case Testing | Simulate scenarios like empty input, blurry image, multiple 
 <hr data-start="564" data-end="567" class="">
 <h3 data-start="569" data-end="606" class=""><strong data-start="573" data-end="606">5. Roles and Responsibilities</strong></h3>
 <div class="overflow-x-auto contain-inline-size">
+<html>
+<body>
+<!--StartFragment--><h3 data-start="569" data-end="606" class=""><strong data-start="573" data-end="606">5. Roles and Responsibilities</strong></h3>
+<div class="overflow-x-auto contain-inline-size">
 Role | Responsibilities
 -- | --
 QA Lead | Author the test strategy, review plans, and supervise test executions
@@ -125,6 +129,8 @@ Backend Developer | Maintain API functionality and implement fixes from QA feedb
 AI Specialist | Ensure AI predictions are consistent with real data and improve accuracy if needed
 
 </div><!--EndFragment-->
+</body>
+</html>
 
 
 
