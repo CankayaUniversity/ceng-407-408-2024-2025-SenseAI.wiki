@@ -89,7 +89,46 @@ Security Testing | Test session expiry, input sanitization, password protection,
 Edge Case Testing | Simulate scenarios like empty input, blurry image, multiple faces, long messages, etc.
 
 
+<html>
+<body>
+<!--StartFragment--><h3 data-start="168" data-end="195" class=""><strong data-start="172" data-end="195">4. Test Environment</strong></h3>
+<ul data-start="197" data-end="562">
+<li data-start="197" data-end="257" class="">
+<p data-start="199" data-end="257" class=""><strong data-start="199" data-end="211">Frontend</strong>: Flutter-based mobile app targeting Android</p>
+</li>
+<li data-start="258" data-end="297" class="">
+<p data-start="260" data-end="297" class=""><strong data-start="260" data-end="271">Backend</strong>: Node.js and Express.js</p>
+</li>
+<li data-start="298" data-end="323" class="">
+<p data-start="300" data-end="323" class=""><strong data-start="300" data-end="312">Database</strong>: MongoDB</p>
+</li>
+<li data-start="324" data-end="365" class="">
+<p data-start="326" data-end="365" class=""><strong data-start="326" data-end="341">AI Services</strong>: TensorFlow, DeepFace</p>
+</li>
+<li data-start="366" data-end="437" class="">
+<p data-start="368" data-end="437" class=""><strong data-start="368" data-end="386">Authentication</strong>: Firebase Auth (email/password + Google Sign-In)</p>
+</li>
+<li data-start="438" data-end="484" class="">
+<p data-start="440" data-end="484" class=""><strong data-start="440" data-end="454">Biometrics</strong>: Google Fit SDK integration</p>
+</li>
+<li data-start="485" data-end="562" class="">
+<p data-start="487" data-end="562" class=""><strong data-start="487" data-end="496">Tools</strong>: Postman, JMeter, Android Studio Emulator, GitHub Actions (CI/CD)</p>
+</li>
+</ul>
+<hr data-start="564" data-end="567" class="">
+<h3 data-start="569" data-end="606" class=""><strong data-start="573" data-end="606">5. Roles and Responsibilities</strong></h3>
+<div class="overflow-x-auto contain-inline-size">
+Role | Responsibilities
+-- | --
+QA Lead | Author the test strategy, review plans, and supervise test executions
+QA Engineer | Write and run test cases, log and retest bugs, and ensure traceability
+Mobile Developer | Implement feature changes and resolve UI/UX issues
+Backend Developer | Maintain API functionality and implement fixes from QA feedback
+AI Specialist | Ensure AI predictions are consistent with real data and improve accuracy if needed
 
+</div><!--EndFragment-->
+</body>
+</html>
 
 
 <hr>
