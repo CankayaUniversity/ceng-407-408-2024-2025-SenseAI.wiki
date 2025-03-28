@@ -118,6 +118,92 @@ Edge Case Testing | Simulate scenarios like empty input, blurry image, multiple 
 <html>
 <body>
 
+### 5. Roles and Responsibilities
+
+| Role              | Responsibilities                                                                   |
+|-------------------|--------------------------------------------------------------------------------------|
+| QA Lead           | Author the test strategy, review plans, and supervise test executions               |
+| QA Engineer       | Write and run test cases, log and retest bugs, and ensure traceability              |
+| Mobile Developer  | Implement feature changes and resolve UI/UX issues                                  |
+| Backend Developer | Maintain API functionality and implement fixes from QA feedback                     |
+| AI Specialist     | Ensure AI predictions are consistent with real data and improve accuracy if needed  |
+
+---
+
+### 6. Entry and Exit Criteria
+
+**Entry Criteria**
+- Feature implementation is complete and deployed to the test environment
+- Required API endpoints are functional and documented
+- Test database includes test users, images, and sample biometric data
+
+**Exit Criteria**
+- All high and medium priority test cases pass
+- No critical or blocker-level bugs remain unresolved
+- Regression testing is completed for fixed bugs
+- Final test summary is approved by project stakeholders
+
+---
+
+### 7. Test Case ID Format
+
+Each test case ID follows this structure:
+
+```
+<Module>.<Component>.<Type>.<Index>
+```
+
+**Legend**
+- `Module`: The main section (e.g., MO = Mobile, API = Backend)
+- `Component`: Feature area (e.g., LG = Login, AI = Emotion Detection)
+- `Type`: Test type (`fn` = Functional, `ui` = UI, `sec` = Security, etc.)
+- `Index`: Sequential number
+
+**Examples**
+- `MO.LG.fn.01` → Mobile > Login > Functional Test 01  
+- `MO.AI.fn.07` → Mobile > AI > Functional Test 07  
+- `MO.SEC.fn.03` → Mobile > Security > Functional Test 03
+
+---
+
+### 8. Risks and Mitigations
+
+| Risk                               | Mitigation Strategy                                     |
+|------------------------------------|----------------------------------------------------------|
+| Biometric sensors unavailable      | Allow manual mood input as fallback                     |
+| Emotion misclassification by AI   | Retrain model with more balanced, real-world datasets   |
+| Slow performance on older phones   | Add loading screens and optimize API call latency       |
+| Data privacy breaches              | Implement strong encryption and comply with GDPR        |
+| Face rotation/multiple faces       | Guide user with UI prompts and reject invalid inputs    |
+
+---
+
+### 9. Deliverables
+
+- ✅ Test Plan Document (this wiki page)  
+- ✅ Test Case Document (40+ cases, A1/V1 format)  
+- ✅ Bug Tracking Sheet (Excel or Jira)  
+- ✅ Test Summary Report (pass/fail metrics)  
+- ✅ CI/CD Test Logs (automated test executions)
+
+---
+
+### 10. Test Schedule
+
+| Milestone              | Description                                  | Target Date |
+|------------------------|----------------------------------------------|-------------|
+| Test Plan Finalization | Scope, goals, and approach finalized         | March 30    |
+| Test Case Completion   | All test cases are written and reviewed      | March 31    |
+| Test Execution Phase   | Manual and automated test runs               | April 1–10  |
+| Bug Fixing Sprint      | Major issues fixed by development team       | April 10–15 |
+| Final QA Sign-Off      | Project approved by QA                       | April 16    |
+
+---
+
+**Document Version**: 1.1  
+**Prepared by**: *SenseAI QA Team*  
+**Last Updated**: March 28, 2025
+
 
 <hr>
 <p><em>Document Version: 1.1</em><br>
