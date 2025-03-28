@@ -117,63 +117,7 @@ Edge Case Testing | Simulate scenarios like empty input, blurry image, multiple 
 </ul>
 <html>
 <body>
-<!--StartFragment--><h3 data-start="140" data-end="177" class=""><strong data-start="144" data-end="177">5. Roles and Responsibilities</strong></h3>
-<div class="overflow-x-auto contain-inline-size">
-Role | Responsibilities
--- | --
-QA Lead | Author the test strategy, review plans, and supervise test executions
-QA Engineer | Write and run test cases, log and retest bugs, and ensure traceability
-Mobile Developer | Implement feature changes and resolve UI/UX issues
-Backend Developer | Maintain API functionality and implement fixes from QA feedback
-AI Specialist | Ensure AI predictions are consistent with real data and improve accuracy if needed
 
-</div><!--EndFragment-->
-</body>
-</html>
-
-6. Entry and Exit Criteria
-Entry Criteria
-
-Feature implementation is complete and deployed to the test environment
-
-Required API endpoints are functional and documented
-
-Test database includes test users, images, and sample biometric data
-
-Exit Criteria
-
-All high and medium priority test cases pass
-
-No critical or blocker-level bugs remain unresolved
-
-Regression testing is completed for fixed bugs
-
-Final test summary is approved by project stakeholders
-
-7. Test Case ID Format
-Each test case ID follows this structure:
-
-php-template
-Kopyala
-Düzenle
-<Module>.<Component>.<Type>.<Index>
-Legend
-
-Module: The main section (e.g., MO = Mobile, API = Backend)
-
-Component: Feature area (e.g., LG = Login, AI = Emotion Detection)
-
-Type: Test type (fn = Functional, ui = UI, sec = Security, etc.)
-
-Index: Sequential number
-
-Examples
-
-MO.LG.fn.01 → Mobile > Login > Functional Test 01
-
-MO.AI.fn.07 → Mobile > AI > Functional Test 07
-
-MO.SEC.fn.03 → Mobile > Security > Functional Test 03
 
 <hr>
 <p><em>Document Version: 1.1</em><br>
