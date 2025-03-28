@@ -131,6 +131,35 @@ AI Specialist | Ensure AI predictions are consistent with real data and improve 
 </body>
 </html>
 
+
+6. Entry and Exit Criteria
+Entry Criteria:
+Feature implementation is complete and deployed to test environment
+
+Required endpoints are stable and documented
+
+Test data (users, faces, chat samples) are available in test DB
+
+Exit Criteria:
+All major test cases executed with PASS status
+
+No open critical/blocker issues
+
+Regression tests passed after fixes
+
+Stakeholder review and approval of test report
+
+7. Test Case ID Format
+Each test case will be labeled using this standard format:
+<Module>.<Component>.<Type>.<Index>
+
+Examples:
+
+MO.LG.fn.01 — Mobile > Login > Functional Test 01
+
+MO.AI.fn.07 — Mobile > AI > Functional Test 07
+
+MO.SEC.fn.03 — Mobile > Security > Functional Test 03
 <hr>
 <p><em>Document Version: 1.1</em><br>
 <em>Prepared by: SenseAI QA Team</em><br>
