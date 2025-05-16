@@ -1,6 +1,5 @@
 # Test Case Document
 
-## Page 1
 
 ### TC ID: MO.LG.fn.01
 **Title:** Login with valid credentials  
@@ -50,7 +49,6 @@
 **Priority:** High  
 **Category:** Acceptance  
 
-## Page 2
 
 **Estimated Time:** 5 mins  
 **Dependency:** None  
@@ -100,7 +98,6 @@
 
 **Procedure:**
 
-## Page 3
 
 - [A1] Type a message in the input box
 - [A2] Click 'Send'
@@ -152,7 +149,6 @@
 ### TC ID: MO.AI.fn.03
 **Title:** Upload image without a face  
 
-## Page 4
 
 **Purpose:** Prevent analysis when image has no human face  
 **Requirements:** 3.1.1.8  
@@ -200,7 +196,6 @@
 **Dependency:** AI model should be active  
 **Setup:** Have a blurred or masked face image ready  
 
-## Page 5
 
 **Procedure:**
 - [A1] Upload the image
@@ -249,7 +244,6 @@
 
 **Expected Result:** User should be blocked and unable to log in  
 
-## Page 6
 
 ---
 
@@ -301,7 +295,6 @@
 
 **Procedure:**
 
-## Page 7
 
 - [A1] Inspect password column in DB
 - [V1] Verify that all passwords are hashed
@@ -353,7 +346,6 @@
 ### TC ID: MO.SEC.fn.05
 **Title:** Test rate limiting via API  
 
-## Page 8
 
 **Purpose:** Ensure API has login throttling to prevent brute force  
 **Requirements:** 3.6.3  
@@ -403,7 +395,6 @@
 **Procedure:**
 - [A1] Upload valid face image
 
-## Page 9
 
 - [A2] Click "Send"
 - [N1] Observe chatbot response
@@ -455,7 +446,6 @@
 **Requirements:** 3.1.1.8  
 **Priority:** High  
 
-## Page 10
 
 **Category:** Functional  
 **Estimated Time:** 3 mins  
@@ -504,8 +494,6 @@
 - [A1] Try to access biometric analysis
 - [A2] Observe error or fallback screen
 - [V1] Confirm system allows manual mood input  
-
-## Page 11
 
 **Expected Result:** System allows manual input with appropriate warning  
 
