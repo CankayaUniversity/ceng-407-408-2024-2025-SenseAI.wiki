@@ -28,14 +28,15 @@ Innovative System Design and Development II
 ## Table of Contents
 
 - [1. INTRODUCTION](#introduction)
-- [2. Version Control](#version-control)
-- [3. Overview](#overview)
-- [4. Scope](#scope)
-- [5. Terminology](#terminology)
-- [6. FEATURES TO BE TESTED](#features-to-be-tested)
-  - [6.1 Login (LG)](#login-lg)
-  - [6.2 Add User (AU)](#add-user-au)
-
+- [1.1 Version Control](#version-control)
+- [1.2 Overview](#overview)
+- [1.3 Scope](#scope)
+- [1.4 Terminology](#terminology)
+- [2. FEATURES TO BE TESTED](#features-to-be-tested)
+  - [2.1 Login (LG)](#login-lg)
+  - [2.2 Add User (AU)](#add-user-au)
+- [3. FEATURES NOT BE TESTED](#features-not-be-tested)
+- [4. Item Pass/Fail Criteria](#item-pass-fail-criteria)
 - [7. Detailed Test Cases](#detailed-test-cases)
   - [7.1 MO.ADM.fn.01](#mo-adm-fn-01)
   - [7.2 MO.ADM.fn.02](#mo-adm-fn-02)
@@ -74,7 +75,7 @@ Innovative System Design and Development II
 
 This document outlines the testing strategy for the SenseAI system, which is developed as part of the CENG 408 project. It includes the test plan, design specifications, and detailed test cases for major functionalities such as login, user management, AI interactions, API stability, and security validations.
 
-## 2. Version Control <a name="version-control"></a>
+## 1.1 Version Control <a name="version-control"></a>
 
 | Version No | Description of Changes | Date          |
 |------------|------------------------|---------------|
@@ -101,11 +102,11 @@ This document includes all test-related artifacts for the SenseAI project, inclu
 
 ## 6. FEATURES TO BE TESTED <a name="features-to-be-tested"></a>
 
-### 7. Login (LG) <a name="login-lg"></a>
+### 6.1 Login (LG) <a name="login-lg"></a>
 
 Login feature allows users (admins and guests) to securely access the platform. It includes credential validation, session creation, and error handling for invalid attempts.
 
-### 8. Add User (AU) <a name="add-user-au"></a>
+### 6.2 Add User (AU) <a name="add-user-au"></a>
 
 Admin users can add new users into the system, including validation checks for existing records and form input constraints. Guest users have limited or no access to this functionality.
 
