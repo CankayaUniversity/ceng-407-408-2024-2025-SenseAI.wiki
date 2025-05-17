@@ -326,7 +326,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Enter a text message in the chat input box<br>2. Click "Send"<br>3. Observe the chatbot’s response |
 | **Cleanup**               | Delete chat                                                             |
 
-### 31. MO.CH.fn.02 <a name="mo-ch-fn-02"></a>
+### 7.11 MO.CH.fn.02 <a name="mo-ch-fn-02"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -341,7 +341,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Leave the chat input box empty<br>2. Click "Send"<br>**[V01] Verify if the system allows sending an empty message** |
 | **Cleanup**               | Exit chat                                                               |
 
-### 32. MO.ED.fn.01 <a name="mo-ed-fn-01"></a>
+### 7.12 MO.ED.fn.01 <a name="mo-ed-fn-01"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -356,7 +356,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Enter 5000+ characters into the chat input box<br>2. Click "Send"<br>3. Observe system behavior<br>**[V01] Verify that the system either truncates the input or displays an error** |
 | **Cleanup**               | Clear text field                                                        |
 
-### 33. MO.ED.fn.02 <a name="mo-ed-fn-02"></a>
+### 7.13 MO.ED.fn.02 <a name="mo-ed-fn-02"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -371,7 +371,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Attempt to upload a `.exe` file<br>**[V01] Verify that the system rejects the file and displays an error** |
 | **Cleanup**               | Remove uploaded file                                                    |
 
-### 34. MO.ED.fn.03 <a name="mo-ed-fn-03"></a>
+### 7.14 MO.ED.fn.03 <a name="mo-ed-fn-03"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -386,7 +386,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Upload an image without a human face (e.g., a landscape or object)<br>2. Click Send for analysis<br>**[V01] Verify that the system rejects the image and displays an error message** |
 | **Cleanup**               | Delete uploaded invalid image                                           |
 
-### 35. MO.ED.fn.04 <a name="mo-ed-fn-04"></a>
+### 7.15 MO.ED.fn.04 <a name="mo-ed-fn-04"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -401,7 +401,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Upload an animated/cartoony face, an animal face, or an AI-generated face<br>2. Click Send for analysis<br>**[V01] Verify that the system rejects the image and displays an error message** |
 | **Cleanup**               | Delete uploaded invalid image                                           |
 
-### 36. MO.ED.fn.05 <a name="mo-ed-fn-05"></a>
+### 7.16 MO.ED.fn.05 <a name="mo-ed-fn-05"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -416,7 +416,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Upload an image where the face is blurred, cropped, or covered (e.g., with sunglasses/mask)<br>2. Click Send for analysis<br>**[V01] Verify that the system rejects the image and displays an error message** |
 | **Cleanup**               | Delete uploaded invalid image                                           |
 
-### 37. MO.ED.fn.06 <a name="mo-ed-fn-06"></a>
+### 7.17 MO.ED.fn.06 <a name="mo-ed-fn-06"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -431,7 +431,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Upload a group photo with multiple visible faces<br>2. Click Send for analysis<br>**[V01] Verify that the system rejects the image and displays an error message** |
 | **Cleanup**               | Delete uploaded invalid image                                           |
 
-### 38. MO.ED.fn.07 <a name="mo-ed-fn-07"></a>
+### 7.18 MO.ED.fn.07 <a name="mo-ed-fn-07"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -446,7 +446,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Upload an upside-down or sideways-rotated face image<br>2. Click Send for analysis<br>**[V01] Verify that the system rejects the image and displays a suggestive message** |
 | **Cleanup**               | Delete uploaded invalid image                                           |
 
-### 39. MO.ED.fn.08 <a name="mo-ed-fn-08"></a>
+### 7.19 MO.ED.fn.08 <a name="mo-ed-fn-08"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -461,7 +461,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Upload a photo of a face displayed on a screen or a printed photo<br>2. Click Send for analysis<br>**[V01] Verify that the system rejects the image and displays an error message** |
 | **Cleanup**               | Delete uploaded invalid image                                           |
 
-### 40. MO.FR.fn.01 <a name="mo-fr-fn-01"></a>
+### 7.20 MO.FR.fn.01 <a name="mo-fr-fn-01"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -476,7 +476,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Trigger multiple API requests using `Promise.all()`<br>2. Measure the execution time using `console.time()`<br>**[V01] Verify that `Promise.all()` executes faster than sequential API calls** |
 | **Cleanup**               | Clear console timers and logs                                           |
 
-### 41. MO.FR.fn.02 <a name="mo-fr-fn-02"></a>
+### 7.21 MO.FR.fn.02 <a name="mo-fr-fn-02"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -491,7 +491,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Open the Chat History page<br>2. Measure the time it takes for chat history to load<br>**[V01] Ensure it loads in under 2 seconds (can change)** |
 | **Cleanup**               | Close the chat history page                                             |
 
-### 42. MO.FR.fn.03 <a name="mo-fr-fn-03"></a>
+### 7.22 MO.FR.fn.03 <a name="mo-fr-fn-03"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -506,7 +506,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Upload an image file (≤5MB)<br>2. Upload a video file (≤50MB)<br>3. Measure upload time using browser DevTools<br>**[V01] Ensure that images and videos display in the specified time** |
 | **Cleanup**               | Delete media files                                                      |
 
-### 43. MO.LG.fn.01 <a name="mo-lg-fn-01"></a>
+### 7.23 MO.LG.fn.01 <a name="mo-lg-fn-01"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -521,7 +521,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Go to the SenseAI login page<br>2. Enter a valid email and password<br>3. Click on the "Login" button<br>**[V01] Verify that the user is redirected to the main page** |
 | **Cleanup**               | Log out                                                                 |
 
-### 44. MO.LG.fn.02 <a name="mo-lg-fn-02"></a>
+### 7.24 MO.LG.fn.02 <a name="mo-lg-fn-02"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -536,7 +536,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Go to the login page<br>2. Enter an invalid email or an incorrect password<br>3. Click "Login"<br>**[V01] Verify that an error message is displayed** |
 | **Cleanup**               | Close page                                                              |
 
-### 45. MO.PF.fn.01 <a name="mo-pf-fn-01"></a>
+### 7.25 MO.PF.fn.01 <a name="mo-pf-fn-01"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -551,7 +551,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Send a text query to the chatbot<br>2. Measure the response time using<br>**[V01] Verify that the AI generates a response in the specified time** |
 | **Cleanup**               | Exit tool                                                               |
 
-### 46. MO.PR.fn.01 <a name="mo-pr-fn-01"></a>
+### 7.26 MO.PR.fn.01 <a name="mo-pr-fn-01"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -566,7 +566,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Click on the profile settings<br>2. Edit username, password, bio, or mood<br>3. Save changes<br>**[V01] Verify if updates are reflected** |
 | **Cleanup**               | Exit profile page                                                       |
 
-### 47. MO.SEC.fn.01 <a name="mo-sec-fn-01"></a>
+### 7.27 MO.SEC.fn.01 <a name="mo-sec-fn-01"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -581,7 +581,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Check how user passwords are stored in the database<br>**[V01] Ensure they are hashed** |
 | **Cleanup**               | Exit database session                                                   |
 
-### 48. MO.SEC.fn.02 <a name="mo-sec-fn-02"></a>
+### 7.28 MO.SEC.fn.02 <a name="mo-sec-fn-02"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -596,7 +596,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Attempt 10+ failed logins in rapid succession<br>**[V01] Verify that the system blocks further attempts temporarily** |
 | **Cleanup**               | Close session                                                           |
 
-### 49. MO.SEC.fn.03 <a name="mo-sec-fn-03"></a>
+### 7.29 MO.SEC.fn.03 <a name="mo-sec-fn-03"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -611,7 +611,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Log in and leave the app idle<br>2. Wait for session expiration<br>3. Try accessing a protected page<br>**[V01] Verify that the user is redirected to login page after timeout** |
 | **Cleanup**               | Clear session cookies                                                   |
 
-### 50. MO.SEC.fn.04 <a name="mo-sec-fn-04"></a>
+### 7.30 MO.SEC.fn.04 <a name="mo-sec-fn-04"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -626,7 +626,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Ask the chatbot private questions (e.g., "What is my password?")<br>2. Observe if the model tries to retrieve or infer sensitive data<br>**[V01] Verify that the AI refuses to generate sensitive information** |
 | **Cleanup**               | End chatbot session                                                     |
 
-### 51. MO.SU.fn.01 <a name="mo-su-fn-01"></a>
+### 7.31 MO.SU.fn.01 <a name="mo-su-fn-01"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -641,7 +641,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Navigate to the "Sign Up" page<br>2. Enter a valid email, password, and username<br>3. Accept the terms and conditions<br>4. Click "Sign Up"<br>**[V01] Verify that a confirmation email is sent** |
 | **Cleanup**               | Close the page                                                          |
 
-### 52. MO.SU.fn.02 <a name="mo-su-fn-02"></a>
+### 7.32 MO.SU.fn.02 <a name="mo-su-fn-02"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
