@@ -1,6 +1,5 @@
 # Test Plan, Test Design Specifications and Test Cases
 
-## MIDDLE EAST TECHNICAL UNIVERSITY
 
 **ÇANKAYA UNIVERSITY**
 
