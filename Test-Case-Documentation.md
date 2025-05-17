@@ -37,6 +37,15 @@ Innovative System Design and Development II
   - [2.2 Add User (AU)](#add-user-au)
 - [3. FEATURES NOT BE TESTED](#features-not-be-tested)
 - [4. Item Pass/Fail Criteria](#item-pass-fail-criteria)
+- [4.1 Exit Criteria](#exit-criteria)
+- [5. References](#references)
+- [6. Test Design Specifications](#test-design-specifications)
+- [6.1 Login (LG)](#login-lg)
+- [6.1.1 Subfeatures to be tested](#subfeatures-to-be-tested)
+- [6.1.2 Test Cases](#test-cases)
+- [6.2 Add User (AU)](#add-user)
+- [6.2.1 Subfeatures to be tested](#subfeatures-to-be-tested)
+- [6.2.2 Test Cases](#test-cases)
 - [7. Detailed Test Cases](#detailed-test-cases)
   - [7.1 MO.ADM.fn.01](#mo-adm-fn-01)
   - [7.2 MO.ADM.fn.02](#mo-adm-fn-02)
@@ -83,15 +92,15 @@ This document outlines the testing strategy for the SenseAI system, which is dev
 | 1.1        | Second Version         | April 20, 2025 |
 | 1.2        | Third Version          | May 20, 2025   |
 
-## 3. Overview <a name="overview"></a>
+## 1.2 Overview <a name="overview"></a>
 
 This document outlines the testing strategy for the SenseAI system, which is developed as part of the CENG 408 project. It includes the test plan, design specifications, and detailed test cases for major functionalities such as login, user management, AI interactions, API stability, and security validations.
 
-## 4. Scope <a name="scope"></a>
+## 1.3 Scope <a name="scope"></a>
 
 This document includes all test-related artifacts for the SenseAI project, including features to be tested, features not to be tested, pass/fail criteria, test design specifications, and detailed test cases for primary system features. Section 7 contains the detailed test cases already completed.
 
-## 5. Terminology <a name="terminology"></a>
+## 1.4 Terminology <a name="terminology"></a>
 
 | Acronym | Definition                          |
 |---------|-------------------------------------|
@@ -100,47 +109,47 @@ This document includes all test-related artifacts for the SenseAI project, inclu
 | TC_ID   | Test Case Identifier                |
 | API     | Application Programming Interface   |
 
-## 6. FEATURES TO BE TESTED <a name="features-to-be-tested"></a>
+## 2. FEATURES TO BE TESTED <a name="features-to-be-tested"></a>
 
-### 6.1 Login (LG) <a name="login-lg"></a>
+### 2.1 Login (LG) <a name="login-lg"></a>
 
 Login feature allows users (admins and guests) to securely access the platform. It includes credential validation, session creation, and error handling for invalid attempts.
 
-### 6.2 Add User (AU) <a name="add-user-au"></a>
+### 2.2 Add User (AU) <a name="add-user-au"></a>
 
 Admin users can add new users into the system, including validation checks for existing records and form input constraints. Guest users have limited or no access to this functionality.
 
-## 9. FEATURES NOT TO BE TESTED <a name="features-not-to-be-tested"></a>
+## 3. FEATURES NOT TO BE TESTED <a name="features-not-to-be-tested"></a>
 
 - Third-party APIs (e.g., Google Fit): Assumed to be stable and tested by providers.
 - UI Styling: Visual appearance and CSS responsiveness are out of scope for functional testing.
 - Deployment scripts: Server deployment and DevOps pipelines will not be part of functional testing.
 
-## 10. ITEM PASS/FAIL CRITERIA <a name="item-passfail-criteria"></a>
+## 4. ITEM PASS/FAIL CRITERIA <a name="item-passfail-criteria"></a>
 
 A test case is considered *Pass* if all expected outcomes (verification steps) are met without any system errors. A test case is considered *Fail* if any verification step is not met, results are inconsistent, or system errors occur.
 
-### 11. Exit Criteria <a name="exit-criteria"></a>
+### 4.1 Exit Criteria <a name="exit-criteria"></a>
 
 - All critical and high-priority test cases are executed.
 - At least 95% of test cases must pass.
 - All high and medium severity bugs are resolved.
 
-## 12. REFERENCES <a name="references"></a>
+## 5. REFERENCES <a name="references"></a>
 
 - IS502_Group1_SRS_V2.0, December 12, 2009
 - SenseAI GitHub Repository: [https://github.com/CankayaUniversity/ceng-407-408-2024-2025-SenseAI](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-SenseAI)
 
-## 13. TEST DESIGN SPECIFICATIONS <a name="test-design-specifications"></a>
+## 6. TEST DESIGN SPECIFICATIONS <a name="test-design-specifications"></a>
 
-### 14. Login (LG) <a name="login-lg-1"></a>
+### 6.1 Login (LG) <a name="login-lg-1"></a>
 
-#### 15. Subfeatures to be tested <a name="subfeatures-to-be-tested"></a>
+#### 6.1.1 Subfeatures to be tested <a name="subfeatures-to-be-tested"></a>
 
 - **Admin (LG.AD):** Login functionalities specific to admin accounts, including access to admin panel and sensitive functions.
 - **Guest (LG.GT):** Basic login and limited access functionalities for guest accounts.
 
-#### 16. Test Cases <a name="test-cases"></a>
+#### 6.1.2 Test Cases <a name="test-cases"></a>
 
 | TC ID     | Requirements | Priority | Scenario Description                             |
 |-----------|--------------|----------|-------------------------------------------------|
@@ -149,14 +158,14 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | LG.GT.01  | 3.1          | M        | Guest user logs in with correct credentials     |
 | LG.GT.02  | 3.1          | M        | Guest login attempt with wrong password         |
 
-### 17. Add User (AU) <a name="add-user-au-1"></a>
+### 6.2 Add User (AU) <a name="add-user-au-1"></a>
 
-#### 18. Subfeatures to be tested <a name="subfeatures-to-be-tested-1"></a>
+#### 6.2.1 Subfeatures to be tested <a name="subfeatures-to-be-tested-1"></a>
 
 - **Admin (AU.AD):** Ability for admin to add new users, check for duplicates, and validate input fields.
 - **Guest (AU.GT):** Guests do not have access to add user functionality.
 
-#### 19. Test Cases <a name="test-cases-1"></a>
+#### 6.2.2 Test Cases <a name="test-cases-1"></a>
 
 | TC ID     | Requirements | Priority | Scenario Description                          |
 |-----------|--------------|----------|----------------------------------------------|
@@ -165,9 +174,9 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | AU.AD.03  | 3.3          | M        | Attempt to add user with missing fields      |
 | AU.GT.01  | 3.3          | L        | Guest attempts to access Add User screen     |
 
-## 20. Detailed Test Cases <a name="detailed-test-cases"></a>
+## 7. Detailed Test Cases <a name="detailed-test-cases"></a>
 
-### 21. MO.ADM.fn.01 <a name="mo-adm-fn-01"></a>
+### 7.1 MO.ADM.fn.01 <a name="mo-adm-fn-01"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -182,7 +191,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Navigate to the admin panel<br>2. Search for a user<br>3. Open user details<br>**[V01] Verify the displayed data** |
 | **Cleanup**               | Exit user record page                                                   |
 
-### 22. MO.ADM.fn.02 <a name="mo-adm-fn-02"></a>
+### 7.2 MO.ADM.fn.02 <a name="mo-adm-fn-02"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -197,7 +206,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Navigate to the "User Access Control" page<br>2. Select a user<br>3. Click "Block"<br>4. **[V01] Verify that the user is blocked** |
 | **Cleanup**               | Exit user access page                                                   |
 
-### 23. MO.AI.fn.01 <a name="mo-ai-fn-01"></a>
+### 7.3 MO.AI.fn.01 <a name="mo-ai-fn-01"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -212,7 +221,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Tap the microphone button<br>2. Speak into the microphone<br>3. Click "Send"<br>4. Observe the chatbot’s response<br>**[V01] Verify if the chatbot analyzes the voice and generates a response** |
 | **Cleanup**               | Delete chat                                                             |
 
-### 24. MO.AI.fn.02 <a name="mo-ai-fn-02"></a>
+### 7.4 MO.AI.fn.02 <a name="mo-ai-fn-02"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -227,7 +236,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Enable biometric data option<br>2. Ensure heart rate data is available<br>3. Send biometric data to the chatbot via a compatible smart watch<br>4. Observe the chatbot’s response<br>**[V01] Verify if the system retrieves heart rate data and uses it for analysis** |
 | **Cleanup**               | Delete chat                                                             |
 
-### 25. MO.AI.fn.03 <a name="mo-ai-fn-03"></a>
+### 7.5 MO.AI.fn.03 <a name="mo-ai-fn-03"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -242,7 +251,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Tap the camera button<br>2. Send an image<br>3. Observe the chatbot’s response<br>**[V01] Verify if the chatbot analyzes the image and generates a response** |
 | **Cleanup**               | Delete chat                                                             |
 
-### 26. MO.API.fn.01 <a name="mo-api-fn-01"></a>
+### 7.6 MO.API.fn.01 <a name="mo-api-fn-01"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -257,7 +266,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Send a request to the AI model API endpoint (e.g., `/api/chat`)<br>2. Check if the API returns a 200 OK response<br>**[V01] Verify if the response contains expected JSON fields (e.g., { "message": "response text" })**<br>**[V02] Verify that API returns a valid response with AI-generated text** |
 | **Cleanup**               | Close testing tool                                                      |
 
-### 27. MO.API.fn.02 <a name="mo-api-fn-02"></a>
+### 7.7 MO.API.fn.02 <a name="mo-api-fn-02"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -272,7 +281,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Send 50 simultaneous API requests using a load testing tool<br>2. Monitor the server’s response times<br>3. Ensure no request returns an error (`5xx` errors)<br>**[V01] Verify that server handles concurrent requests with minimal delay** |
 | **Cleanup**               | Close testing tool                                                      |
 
-### 28. MO.API.fn.03 <a name="mo-api-fn-03"></a>
+### 7.8 MO.API.fn.03 <a name="mo-api-fn-03"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -287,7 +296,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Send a valid request → Expect 200 OK<br>2. Send an invalid request (e.g., missing required fields) → Expect 400 Bad Request<br>3. Try unauthorized access → Expect 401 Unauthorized<br>4. Request a non-existent resource → Expect 404 Not Found<br>**[V01] Verify that the API returns proper status codes** |
 | **Cleanup**               | End test session                                                        |
 
-### 29. MO.API.fn.04 <a name="mo-api-fn-04"></a>
+### 7.9 MO.API.fn.04 <a name="mo-api-fn-04"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
@@ -302,7 +311,7 @@ A test case is considered *Pass* if all expected outcomes (verification steps) a
 | **Procedure**             | 1. Measure the response time for an AI query request<br>2. Ensure the latency is below 1 second for a normal response<br>**[V01] Verify that AI response is received within 1000ms** |
 | **Cleanup**               | Close tool                                                              |
 
-### 30. MO.CH.fn.01 <a name="mo-ch-fn-01"></a>
+### 7.10 MO.CH.fn.01 <a name="mo-ch-fn-01"></a>
 
 | Field                     | Details                                                                 |
 |---------------------------|-------------------------------------------------------------------------|
