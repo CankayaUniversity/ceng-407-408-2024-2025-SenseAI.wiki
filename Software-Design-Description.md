@@ -109,7 +109,7 @@ This document details the design and development process of a software or system
 
 ### 3.1 Login Page
 
-![image](https://github.com/user-attachments/assets/effc91d8-acdf-4198-9103-8ca897cc2817)
+![Image](https://github.com/user-attachments/assets/ca30055e-9014-4ee6-b7dd-e8da52c959f2)
 
 *(Figure 2: Login Page)*
 
@@ -124,7 +124,8 @@ This document details the design and development process of a software or system
 | **Forgot Password Link** | Allows the user to go to the reset screen when they forget their password. |
 
 ### 3.2 Sign up Page
-![image](https://github.com/user-attachments/assets/d11cea0d-144e-4e5f-ad27-87e167a87229)
+
+![image](https://github.com/user-attachments/assets/3b77a702-66b4-417d-a637-a25552abf0ef)
 
 *(Figure 3: Sign up Page)*
 
@@ -140,7 +141,7 @@ This document details the design and development process of a software or system
 
 ### 3.3 Main Page
 
-![image](https://github.com/user-attachments/assets/da269824-d42b-48cc-a6e0-2020277b9664)
+![image](https://github.com/user-attachments/assets/1cf1a803-9adf-412e-abca-2fdd2d4cff82)
 
 *(Figure 4: Main Page)*
 
@@ -156,7 +157,7 @@ This document details the design and development process of a software or system
 
 ### 3.4 AI Chat Page
 
-![image](https://github.com/user-attachments/assets/66660a71-772e-45e9-a906-fb7efbdfca71)
+![image](https://github.com/user-attachments/assets/e5fa8595-536d-4ae6-8306-74588aba963e)
 
 *(Figure 5: AI Chat Page)*
 
@@ -176,7 +177,7 @@ This document details the design and development process of a software or system
 
 ### 3.5 Chat History Page
 
-![image](https://github.com/user-attachments/assets/3b651da7-43a4-4d6b-9a2a-1d2cc3fcd62e)
+![image](https://github.com/user-attachments/assets/5c533517-ba93-4f1d-8d77-1719ff0f51d0)
 
 *(Figure 6: Chat History Page)*
 
@@ -192,154 +193,10 @@ This document details the design and development process of a software or system
 | **Plus Button**           | Redirects to the chat page to add a new chat.                         |
 | **Back Button**           | Redirects previous page.                                              |
 
-### 3.6 User Profile Page
-
-![image](https://github.com/user-attachments/assets/7ef902d2-f148-463c-986f-aaa4bcee1706)
-
-*(Figure 7: User Profile Page)*
-
-| **Title**                 | Hey, [username]                                                       |
-|---------------------------|-------------------------------------------------------------------------|
-| **Sub-Title** | Last Conversation.                      |
-| **Date and Time** | Shows the last conversation date and time.|
-| **Sub-Title**  | Mood        |
-| **Mood Field** | Shows mood type.                                 |
-| **Mood Icon** | Shows mood.                               |
-| **Sub-Title** | We talked about.(Shows the latest chat topic)                 |
-| **Chat Name Field**    | Shows the latest chat title. |
-| **Start Conversation Title**    | Tab for start new chat. |
-| **Sub-Title**    | How are you feeling today? |
-| **Mood Icons** | User select for the day mood.                        |
-| **Home Button** | Tab with a home icon for navigating to the main page.           |
-| **Chat Button** | Tab with a chat bubble icon for accessing chat page.           |
-| **User Profile Button** | Tab with a user icon for see account details.           |
-| **Settings Button** | Tab for managing account.           |
-
-### 3.7 Admin Pages
-
-#### 3.7.1 Admin Panel
-
-![image](https://github.com/user-attachments/assets/be40316b-1874-4a66-a879-1aee0b7ee8f0)
-
-*(Figure 8: Admin Panel Page)*
-
-| **Title**                 | Hey, [username]                                                       |
-|---------------------------|-------------------------------------------------------------------------|
-| **Sub-Title**             | Admin Panel                                                          |
-| **Settings Button**       | Tab for managing account.                                            |
-| **Review User Record**    | Shows user record page to admin.                                     |
-| **User Access Control Button** | Shows user access control page to admin.                      |
-
-#### 3.7.2 User Record Page
-
-![image](https://github.com/user-attachments/assets/07fa68a3-ea85-4c6b-b18b-f7f8b51c9361)
-
-*(Figure 9: User Record Page)*
-
-| **Title**                 | Hey, [username]                                                       |
-|---------------------------|-------------------------------------------------------------------------|
-| **Sub-Title**             | User Record                                                          |
-| **Record Field**          | Shows the record information of users to admin.                               |
-| **Query Contents**        | Redirected query content page.                                       |
-| **Log in/Log out actions** | Redirected log in/out actions page.                                  |
-| **Settings Button**       | Tab for managing account.                                            |
-
-#### 3.7.3 Query Page
-
-![image](https://github.com/user-attachments/assets/f10d6dc4-d692-4dce-803c-1bd7551917d3)
-
-*(Figure 10: Query Page)*
-
-| **Title**                 | Query Content                                                        |
-|---------------------------|-------------------------------------------------------------------------|
-| **Query Button**          | Shows the queries to admin. Tab to see information about query.       |
-| **Settings Button**       | Tab for managing account.                                            |
-
-#### 3.7.4 Log Information Page
-
-![image](https://github.com/user-attachments/assets/3b07bc62-b15a-4e54-b3bf-41442dfe4389)
-
-*(Figure 11: Log Information Page)*
-
-| **Title**                 | Log Information                                                      |
-|---------------------------|-------------------------------------------------------------------------|
-| **Logged in/out Fields**     | Shows the log in/out information of user to admin.   |
-| **Date and Time**           | Shows users log in/out informaiton to admin.          |
-| **Settings Button**           | Tab for managing account.                 |
-
-#### 3.7.5 User Access Control Page
-
-![image](https://github.com/user-attachments/assets/0e673053-5569-40af-8e30-3be74a9b819e)
-
-*(Figure 12: User List Page)*
-
-| **Title**                 | User List                                                  |
-|---------------------------|-------------------------------------------------------------------------|
-| **User Fields**             | Shows users as a list.             |
-| **Search Button**      | Admin searches users with ID or username.                  |
-| **Select User Button**      | Tab the one of user then tab to this button for select the user.                      |
-| **Settings Button**           | Tab for managing account.                 |
-
-![image](https://github.com/user-attachments/assets/6dd5b881-be0d-4abb-8184-9bd0291f2d02)
-
-*(Figure 13: Access Control Page)*
-
-| **Title**                 | User Access Control                                                 |
-|---------------------------|-------------------------------------------------------------------------|
-| **User ID Field**             | Shows users ID information.             |
-| **User Info Field**      | Shows the information of user.                  |
-| **Sub-Title**      | Change Role.                  |
-| **Make Admin Button**      | Tab to button for changing user role.                  |
-| **Sub-Title**      | Block the user.                  |
-| **Block Button**      | Tab to block the user.                  |
-| **Sub-Title**      | Manage Access                 |
-| **Manage Button**      | Tab to manage accessing of user.                  |
-| **Settings Button**           | Tab for managing account.                 |
-
-#### 3.7.6 Configuration Page
-
-![image](https://github.com/user-attachments/assets/3ffcfc20-7dbd-4b28-b79f-38d1f93195c1)
-
-*(Figure 14: Admin Configuration Page)*
-
-| **Title**                 | Configuration                                              |
-|---------------------------|-------------------------------------------------------------------------|
-| **Search Bar**    | Allows searching configurations.                       |
-| **Add Button**       | Allows adding new configurations.                    |
-| **Configuration Box**      | Opens configuration detail popup.                |
-| **Edit Button**           | Allows editing the configuration.                 |
-| **Settings Button**           | Tab for managing account.                 |
-
-### 3.8 Forgot Password Pages
-
-![image](https://github.com/user-attachments/assets/a3e24c01-89ea-4a71-a7a3-5486f84faa0e)
-
-*(Figure 15: Entering E-Mail Address Page)*
-
-| **Title**                 | SenseAI                                                     |
-|---------------------------|-------------------------------------------------------------------------|
-| **Expanation Part**           | Explanation for directing user.                                          |
-| **E-mail Field**    | Field where the user will enter hir/her e-mail address.Accepts data only in e-mail format.                        |
-| **Submit Button**         | Submit for e-mail address.  |
-| **Back to Sign In Link Button**           | Redirects user to the Log In Page.     |
-| **Google Sign-Up Button**           | Secondary button with Google icon for signing up wia Google authentication.                                          |
-
-![image](https://github.com/user-attachments/assets/7737d027-3cf8-452d-896a-7b7c5e54e241)
-
-*(Figure 16: New Password Page)*
-
-| **Title**                 | SenseAI                                                     |
-|---------------------------|-------------------------------------------------------------------------|
-| **New Password Field**           | Field where the user will enter new password.  |
-| **Verify Password Field**    | Field where the user will verify new password.       |
-| **Reset Password Button**         | Button for resetting password.  |
-| **Explanation Part**           | Explain the new passworn constraints.     |
-
 ### 3.9 Settings Page
 
-![image](https://github.com/user-attachments/assets/77ec0d67-ef0a-41f4-a629-005c045b89c0)
-
-*(Figure 17: Settings Page)*
+![image](https://github.com/user-attachments/assets/e61586fd-3b40-434f-b9f5-de3f75f7bf1f)
+*(Figure 7: Settings Page)*
 
 | **Title**                 | Settings                                                            |
 |---------------------------|-------------------------------------------------------------------------|
@@ -358,12 +215,12 @@ This document details the design and development process of a software or system
 
 ![image](https://github.com/user-attachments/assets/61c2fe18-62c5-4f4d-b8f9-94f359ad774a)
 
-*(Figure 19: Module Diagram)*
+*(Figure 8: Module Diagram)*
 
 
 ![image](https://github.com/user-attachments/assets/8b34135e-721a-470e-84d8-81059cb717ca)
 
-*(Figure 20: Class Diagram)*
+*(Figure 9: Class Diagram)*
 
 4.1 Server  Module
 ------------------
@@ -416,7 +273,7 @@ This  diagram  explains  the  user's  registration  and  login  to  the  system.
 
 ![image](https://github.com/user-attachments/assets/54ef1504-8ef0-4f5c-9507-997453a7aaf4)
 
-*(Figure 21: Authentication Activity Diagram)*
+*(Figure 10: Authentication Activity Diagram)*
 
 5.2 Chat  Manager  Module
 -------------------------
@@ -425,7 +282,7 @@ It  is  a  module  where  the  type  of  query  that  the  user  will  send  is 
 
 ![image](https://github.com/user-attachments/assets/e7f09e03-b58a-435d-bd9e-9b2e0c2f15c8)
 
-*(Figure 22: Chat Activity Diagram)*
+*(Figure 11: Chat Activity Diagram)*
 
 5.3 Profile  Management  Module
 -------------------------------
@@ -434,14 +291,14 @@ The  steps  that  users  take  to  change  their  account  properties  are  show
 
 ![image](https://github.com/user-attachments/assets/14e250b1-2749-452d-ab66-5bb0a7aea6e4)
 
-*(Figure 23: Setting Activity Diagram)*
+*(Figure 12: Setting Activity Diagram)*
 
 ## 6. Database Design
 6.1 E-R Diagram
 
 ![image](https://github.com/user-attachments/assets/2220f6c9-1bb8-4eca-a7d7-df9228aa11e3)
 
-*(Figure 24: ERD (Entity-Relationship Diagram)*
+*(Figure 13: ERD (Entity-Relationship Diagram)*
 
 6.2 Tables
 ----------
