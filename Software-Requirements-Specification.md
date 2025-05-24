@@ -31,7 +31,7 @@ This document is designed to be accessible and useful for both technical and non
 
 ● **Speech-to-Text (STT):** Convert user speech to text for processing by the AI.
 
-● **Heart Rate Monitoring:** Retrieve BPM data from connected smartwatches for additional mood analysis. (Google Fit will be utilised to achieve this)
+● **Heart Rate Monitoring:** Retrieve BPM data from connected smart watches for additional mood analysis. (Zepp life will utilised to achieve this)
 
 ● **Chatbot Support:** Provide AI-driven conversational support to guide users through mental wellness strategies.
 
@@ -162,7 +162,7 @@ The system will interact with several hardware components (cameras, microphones,
 
 ○ **Functionality:** Collects biometric data such as heart rate and stress levels from wearable devices (e.g., smartwatches).
 
-○ **Connection:** Communicates with wearable devices via Bluetooth or wireless protocols using **Google Fit API** or third-party SDKs like **Samsung Health SDK** to retrieve data.
+○ **Connection:** Communicates with wearable devices via Bluetooth or wireless protocols to retrieve data.
 
 ○ **Interaction:** Data will be fetched from the wearable device, with user consent for access to health-related data.
 
@@ -176,13 +176,13 @@ The system will interact with several hardware components (cameras, microphones,
 
 **Image Processing Interface:** This is a system interface that analyzes the user's facial expressions. This interface processes the necessary image data to determine the user's emotional state using face recognition and emotion analysis technologies. Real-time face recognition and emotion detection play an important role in the chatbot providing personalized feedback to the user.
 
-**Biometric Data Interface(Google Fit):** An interface that analyzes biometric data received from wearable devices (e.g. smartwatches). This interface collects and interprets information such as heart rate, stress levels, and other health data. Integration of biometric data allows for more accurate feedback by providing a deeper understanding of the user's emotional state.
+**Biometric Data Interface:** An interface that analyzes biometric data received from wearable devices (e.g. smartwatches). This interface collects and interprets information such as heart rate, stress levels, and other health data. Integration of biometric data allows for more accurate feedback by providing a deeper understanding of the user's emotional state.
 
 **Database Interface:** An interface where user data is stored and queried. This interface securely stores users' past sentiments, interactions, and other important information, and provides quick access when needed. The database interface is critical for managing and analyzing user data.[[3]](file:///C:/Users/E/Downloads/SRS_SenseAI_2.docx#_msocom_3) [[4]](file:///C:/Users/E/Downloads/SRS_SenseAI_2.docx#_msocom_4) 
 
 ### 2.1.5 Communication interfaces
 
-The system will use secure and efficient methods for communication between its components. Firebase will handle real-time data updates and ensure everything is synced quickly across devices. Google Authentication API will securely handle user sign-ins and Google Fit API will help capture biometric data like heart rate. The system will also use RESTful APIs to make connecting the app to the backend simple and scalable.
+The system will use secure and efficient methods for communication between its components. Firebase will handle real-time data updates and ensure everything is synced quickly across devices. Google Authentication API will securely handle user sign-ins and Zepp Life will help capture biometric data like heart rate. The system will also use RESTful APIs to make connecting the app to the backend simple and scalable.
 
 The device should have access to a stable internet connection, Wi-Fi, or mobile data, to use all the functionalities.
 
@@ -408,21 +408,24 @@ On this page, users send queries to the system and receive answers. Users can se
 #### ● 3.1.1.9 Forgot Password
 
 If the user clicks on the "forgot password" button, the system directs them to a page where they will write the e-mail that will reset the password. If they enter a valid e-mail, the user should be directed to the page where they will determine the new password. They should click on the "Submit Password" button to save the new password. (Figure 8)
-
-* Login_01 ![Login_01](https://github.com/user-attachments/assets/fcce1b60-161a-438a-b288-295b898404b8) 
-* Login_02 ![Login_02](https://github.com/user-attachments/assets/96ae09e4-983a-40e7-81e3-3bfb47deef6c)
-* Login_03 ![Login_03](https://github.com/user-attachments/assets/738858d2-e590-44d7-bc1b-1097813a9539)
-* Login_04 ![Login_04](https://github.com/user-attachments/assets/3a167ae2-b4d6-4ae9-9862-f6db3954124c)
-* Main_01 ![Main_01](https://github.com/user-attachments/assets/17c859b0-04c2-4594-9207-acca1d992874)
-* Main_02 ![Main_02](https://github.com/user-attachments/assets/ce4207c5-7bf0-4cf9-a48e-eb40ee70235b)
-* Profile_01 ![Profile_01](https://github.com/user-attachments/assets/7a696463-b627-4327-9a45-408e51359d3e)
-* Chat_01 ![Chat_01](https://github.com/user-attachments/assets/4e9ed242-e7c9-4c4f-9fb1-fcfb3b3f3ff2)
-* Chat_02 ![Chat_02](https://github.com/user-attachments/assets/dd5c3265-7c0a-4400-a32c-f63cfa29a742)
-* Admin_01 ![Admin_01](https://github.com/user-attachments/assets/05f35d32-7611-4290-b735-cb11b8ede3cd)
-* Admin_02 ![Admin_02](https://github.com/user-attachments/assets/265b0472-4cc5-4709-b50b-1c67f2d84d15)
-* Admin_03 ![Admin_03](https://github.com/user-attachments/assets/5de77566-06b0-438c-a774-3aca22cb9078)
-* Admin_04_05_06 ![Admin_04_05_06](https://github.com/user-attachments/assets/3749e644-862c-4977-8450-591d866dd17e)
  
+![d2c2a228-9931-453f-8232-3ca52456811b](https://github.com/user-attachments/assets/f6515c24-9169-4043-892a-0053960098d8)
+(Login Page) 
+
+![51b2228b-7bfe-4893-8d16-52b6cb708832](https://github.com/user-attachments/assets/bfdd5c73-ce9a-4ae6-ae7e-6bbe970d5be3)
+(Sign Up Page)
+
+![6cab32b2-5041-4e2a-9f59-446dee42403d](https://github.com/user-attachments/assets/07c979d4-dee6-4c93-9acb-fcbebb9f3322)
+(Chat Page)
+
+![52767c7e-b831-460a-ace3-e702f6c138db](https://github.com/user-attachments/assets/bcfc506d-218c-48de-a6ee-a44937f77694)
+(Main Page)
+
+![d95fe819-279b-45aa-9a18-426bef79ab9c](https://github.com/user-attachments/assets/38a79a51-7f5d-452d-b978-577baa583d61)
+(Chat History Page)
+
+![4d0e3827-7a1d-47ed-a9f0-40a3509ea62a](https://github.com/user-attachments/assets/0910b45d-cf11-4240-bd66-a281810770e4)
+(Settings Page)
 
 ### 3.1.2 Hardware interfaces
 
@@ -695,9 +698,9 @@ The system shall enable SenseAI to receive and analyze users' heartbeat informat
 1. System: Display option for biometric data input.
 2. User: Either check or uncheck the option
 3. System: Check if the user has checked or unchecked the option for biometric data input. If checked, proceed; if unchecked, skip the biometric data retrieval step.
-4. System: Check if Google Fit API is successfully connected to the user’s account (is the user authenticated on Google Fit?).
-5. System: Check if the required biometric data (BPM) is available in Google Fit. If data is unavailable or incomplete, prompt the user to provide manual input or skip this step.
-6. System: Access today’s google fit information(BPM) of the user and send it to the model along with other input type (if exists)
+4. System: Check if Zepp Life API is successfully connected.
+5. System: Check if the required biometric data (BPM) is available in Zepp Life. If data is unavailable or incomplete, prompt the user to provide manual input or skip this step.
+6. System: Access today’s biometric information(BPM) of the user and send it to the model along with other input type (if exists)
 7. System: Displays loading indicator.
 8. Model: Processes the input.
 9. System: Receives analysis results, saves it to the database and the device.
@@ -706,10 +709,10 @@ The system shall enable SenseAI to receive and analyze users' heartbeat informat
 ##### ● 3.2.1.7.3 Associated functional requirements
 
 **REQ-021: Access Latest Heartbeat Data**
-* The system should be able to access the latest heartbeat information from the user’s Google Fit account.
+* The system should be able to access the latest heartbeat information from the user’s Zepp Life account.
 
-**REQ-022: Google Fit Account Linking**
-* Users should only be able to use this input option if they have a Google Fit account linked. If no account is linked, the option should be grayed out, and tapping it should show a text bubble informing users to link their Google Fit accounts.
+**REQ-022: Zepp Life Account Linking**
+* The users should be only able to use this input option if they have a Zepp Life account linked. If no account is linked the option should be grayed out. And tapping it should show a text bubble telling users they need to link their Zepp Life accounts.
 
 **REQ-023: Error Handling for Data Retrieval**
 * If an error occurs while retrieving information or if no data exists, the app should inform the user about the error.
@@ -884,10 +887,10 @@ This feature enables admins to access and manage detailed records of individual 
 > > *  Results or error messages returned for the query.
 > > *  Query status (completed, failed, pending).
 > Biometric Data:
-> > Latest biometric data (e.g., BPM) if the user is connected to Google Fit.
+> > Latest biometric data (e.g., BPM) if the user is connected to Zepp Life.
 > > Connection status: "Connected" or "Not Connected."
 > Linked Services:
-> > Status of connections with external services like Google Fit.
+> > Status of connections with external services like Zepp Life.
 4. System: Display a confirmation dialog for each selected action.
 5. Admin: Confirm or cancel the action.
 6. System: Execute the action, display a record.
@@ -901,7 +904,7 @@ This feature enables admins to access and manage detailed records of individual 
 * The user's query history must be displayed in detail, including query content, results, timestamps, and statuses.
 
 **REQ-022: Biometric Data Access**
-* Biometric data should only be displayed if the user is connected to an external service like Google Fit.
+* Biometric data should only be displayed if the user is connected to an external service like Zepp Life.
 
 **REQ-023: Admin Action Logging**
 * All admin actions must be logged with action type, timestamp, and admin identity for auditing purposes.
