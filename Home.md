@@ -9,12 +9,16 @@ The project involves developing a multimodal psychology chatbot that interacts w
 * Mustafa Tozman(SENG) - 202128014
 
 # Documents
+* [408 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-SenseAI/blob/main/Files/CENG_408_Project_Report_SENSEAI.pdf)
+* [Project Demo](https://youtu.be/as6LOa1pmfQ)
+* [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-SenseAI/blob/main/Files/SenseAI%20CENG%20Poster.pdf)
+* [Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-SenseAI/blob/main/Files/SenseAI_Presentation_408.pdf)
 * [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-SenseAI/wiki/Project-Work-Plan)
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-SenseAI/wiki/Literature-Review)
 * [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-SenseAI/wiki/Software-Requirements-Specification)
 * [Software Design Description](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-SenseAI/wiki/Software-Design-Description)
 * [407 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-SenseAI/blob/main/Files/SenseAI%20Project%20Report.pdf)
-* [408 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-SenseAI/blob/main/Files/CENG_408_Project_Report_SENSEAI.pdf)
+
 
 # [Project Webpage](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-SenseAI/wiki/Project-Web-Page)
 
